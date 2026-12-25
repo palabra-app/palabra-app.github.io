@@ -1,0 +1,1946 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+
+    <link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="mobile-fix.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaDesk – Twoje centrum nauki</title>
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta name="theme-color" content="#d30318">
+
+    <script>
+    try{var d=document.documentElement,g=function(k){return localStorage.getItem(k)==="1"};
+    if(g("ld_theme_auto"))d.setAttribute("data-theme",matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+    if(g("ld_cvd"))d.setAttribute("data-cvd","on");
+    if(g("ld_contrast"))d.setAttribute("data-contrast","high")}catch(e){}
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="polish.css">
+    <link rel="stylesheet" href="mobile-fix.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <a href="#dashboard" class="logo" id="home-logo" title="Przejdź do strony głównej">
+    <span class="logo-icon">
+        <svg viewBox="0 0 24 24">
+            <path d="M5 19V5h3l8 10V5h3v14h-3L8 9v10z"/>
+        </svg>
+    </span>
+    <span class="logo-name">Lingua<span>Desk</span></span>
+</a>
+
+        <div class="menu-title">PRZESTRZEŃ ROBOCZA</div>
+
+        
+<nav class="navigation">
+
+    <a href="#dashboard" class="nav-link active" data-page="dashboard" title="Panel główny">
+        <span class="nav-icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg>
+        </span>
+        <span class="nav-label">Panel główny</span>
+    </a>
+
+   <a href="#learning" class="nav-link" data-page="learning" title="Moja nauka">
+    <span class="nav-icon">
+        <svg viewBox="0 0 24 24">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/>
+            <path d="M4 5.5v13A2.5 2.5 0 0 1 6.5 16H20"/>
+            <path d="M8 7h8M8 10h6"/>
+        </svg>
+    </span>
+    <span class="nav-label">Moja nauka</span>
+</a>
+
+<a href="#dailyWord" class="nav-link" data-page="dailyWord" title="Słówko dnia">
+    <span class="nav-icon">
+        <svg viewBox="0 0 24 24">
+            <path d="M6 3h12v18l-6-4-6 4z"/>
+        </svg>
+    </span>
+    <span class="nav-label">Słówko dnia</span>
+</a>
+
+   <a href="#sets" class="nav-link" data-page="sets" title="Moje zestawy">
+        <span class="nav-icon">
+            <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        </span>
+        <span class="nav-label">Moje zestawy</span>
+    </a>
+
+    <a href="#wordrush" class="nav-link" data-page="wordrush" title="WordRush – gra słowna">
+        <span class="nav-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="5"/>
+                        <path class="wr-bolt" d="M13 6.8L8.6 13h3.2l-.8 4.2L15.4 11h-3.2l.8-4.2z"/>
+                    </svg>
+        </span>
+        <span class="nav-label">WordRush</span>
+    </a>
+
+    <a href="#exercises" class="nav-link" data-page="exercises" title="Ćwiczenia">
+        <span class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="m8 12 3 3 5-6"/><path d="M12 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M12 3v6h8"/></svg>
+        </span>
+        <span class="nav-label">Ćwiczenia</span>
+    </a>
+
+    <a href="#calendar" class="nav-link" data-page="calendar" title="Kalendarz">
+        <span class="nav-icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg>
+        </span>
+        <span class="nav-label">Kalendarz</span>
+    </a>
+
+    <a href="#notes" class="nav-link" data-page="notes" title="Notatki i materiały">
+        <span class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg>
+        </span>
+        <span class="nav-label">Notatki i materiały</span>
+    </a>
+
+    <a href="#statistics" class="nav-link" data-page="statistics" title="Statystyki">
+        <span class="nav-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h17"/><rect x="7" y="12" width="3" height="5" rx="1"/><rect x="13" y="8" width="3" height="9" rx="1"/><rect x="19" y="4" width="3" height="13" rx="1"/></svg>
+        </span>
+        <span class="nav-label">Statystyki</span>
+    </a>
+
+</nav>
+
+
+        <div class="sidebar-bottom">
+            <a href="#settings" class="nav-link" data-page="settings" title="Ustawienia">
+                <span class="nav-icon">⚙</span><span class="nav-label">Ustawienia</span>
+            </a>
+            <div class="user-mini">
+                <div class="avatar">U</div>
+                <div class="user-info">
+                    <strong>Twój profil</strong>
+                    <span>Moja przestrzeń</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+    <header class="topbar">
+    <div>
+        <h1 id="page-title">Panel główny</h1>
+    </div>
+    <div class="topbar-right">
+                <span class="today" id="today"></span>
+                <div class="avatar">U</div>
+            </div>
+        </header>
+
+        <!-- PANEL GŁÓWNY -->
+        <section class="page active" id="dashboard">
+
+            <section class="welcome">
+                <div>
+                    <span class="welcome-tag">WITAJ W LINGUADESK</span>
+                    <h2>¡Hola! Miło Cię widzieć.</h2>
+                    <p>Małe kroki każdego dnia prowadzą do wielkich postępów.</p>
+                </div>
+                <div class="welcome-decoration">¡Hola!</div>
+            </section>
+
+            <div class="section-heading">
+                <div>
+                    <h2>Twoja aktywność</h2>
+                    <p>Podsumowanie Twojej nauki.</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue">▤</div>
+                    <span class="stat-label">Zestawy do nauki</span>
+                    <strong>03</strong>
+                    <span class="stat-caption">Twoje własne materiały</span>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple">✎</div>
+                    <span class="stat-label">Wykonane testy</span>
+                    <strong>12</strong>
+                    <span class="stat-caption">Wszystkie podejścia</span>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green">◈</div>
+                    <span class="stat-label">Słówka do powtórki</span>
+                    <strong>24</strong>
+                    <span class="stat-caption">Czas na utrwalenie</span>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange">↗</div>
+                    <span class="stat-label">Seria nauki</span>
+                    <strong>5 dni</strong>
+                    <span class="stat-caption">Regularność ma znaczenie</span>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="surface-card">
+                    <div class="card-heading">
+                        <div>
+                            <h3>Kontynuuj naukę</h3>
+                            <p>Wróć do ostatnio przerwanego materiału.</p>
+                        </div>
+                        <span class="language-badge">🇪🇸 ES</span>
+                    </div>
+
+                    <div class="course-info">
+                        <div class="course-symbol">ES</div>
+                        <div>
+                            <strong>Język hiszpański</strong>
+                            <span>Aktualny poziom: A2</span>
+                        </div>
+                    </div>
+
+                    <div class="progress-label">
+                        <span>Postęp poziomu A2</span>
+                        <strong>65%</strong>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-value blue-fill" style="width:65%"></div>
+                    </div>
+                    <button class="primary-button" data-go="learning">Przejdź do nauki <span>→</span></button>
+                </div>
+
+                <div class="surface-card">
+                    <div class="card-heading">
+                        <div>
+                            <h3>Najbliższe wydarzenia</h3>
+                            <p>Twoje nadchodzące terminy.</p>
+                        </div>
+                        <button class="text-button" data-go="calendar">Zobacz wszystko →</button>
+                    </div>
+
+                    <div class="event">
+                        <div class="event-date"><strong>22</strong><span>GRU</span></div>
+                        <div class="event-info"><strong>Powtórka gramatyki</strong><span>Hiszpański</span></div>
+                        <span class="event-dot blue-dot"></span>
+                    </div>
+                    <div class="event">
+                        <div class="event-date"><strong>23</strong><span>GRU</span></div>
+                        <div class="event-info"><strong>Test ze słownictwa</strong><span>Hiszpański</span></div>
+                        <span class="event-dot purple-dot"></span>
+                    </div>
+                    <div class="event">
+                        <div class="event-date"><strong>27</strong><span>GRU</span></div>
+                        <div class="event-info"><strong>Powtórka materiału</strong><span>Historia</span></div>
+                        <span class="event-dot orange-dot"></span>
+                    </div>
+                </div>
+            </div>
+
+<!-- SŁÓWKO DNIA – KARTA NA PANELU -->
+<div class="promo-grid">
+<div class="surface-card daily-word-promo">
+    <div class="daily-word-promo-icon">
+        <svg viewBox="0 0 24 24">
+            <path d="M6 3h12v18l-6-4-6 4z"/>
+        </svg>
+    </div>
+
+    <div class="daily-word-promo-content">
+        <span class="small-label">CODZIENNA DAWKA JĘZYKA</span>
+        <h3>Poznaj słówko dnia!</h3>
+        <p>Odkrywaj nowe słowa, poznawaj ich znaczenie i rozwijaj swoje umiejętności językowe każdego dnia.</p>
+
+        <button class="primary-button" data-go="dailyWord">
+            Poznaj słówko <span>→</span>
+        </button>
+    </div>
+</div>
+
+<!-- WORDRUSH – KARTA NA PANELU GŁÓWNYM -->
+            <div class="surface-card wordrush-promo">
+                <div class="wordrush-promo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="5"/>
+                        <path class="wr-bolt" d="M13 6.8L8.6 13h3.2l-.8 4.2L15.4 11h-3.2l.8-4.2z"/>
+                    </svg>
+                </div>
+
+                <div class="wordrush-promo-content">
+                    <span class="small-label">GRA SŁOWNA · 4 JĘZYKI</span>
+                    <h3>WordRush — sprawdź się!</h3>
+                    <p>Odgaduj 5-literowe słowa w 6 próbach. Graj bez ograniczeń i dziennych limitów, kiedy tylko masz ochotę.</p>
+
+                   <button type="button" class="primary-button" data-go="wordrush">
+                        Zagraj <span>→</span>
+                    </button>
+                </div>
+            </div>
+</div><!-- koniec .promo-grid -->
+
+            <div class="surface-card quick-card">
+                <div>
+                    <h3>Co chcesz dzisiaj zrobić?</h3>
+                    <p>Wybierz aktywność i przejdź bezpośrednio do nauki.</p>
+                </div>
+                <div class="quick-actions">
+                    <button class="quick-action" data-go="sets"><span class="quick-icon purple">▤</span>Utwórz zestaw</button>
+                    <button class="quick-action" data-go="learning"><span class="quick-icon blue">◈</span>Ucz się języka</button>
+                    <button class="quick-action" data-go="notes"><span class="quick-icon orange">✎</span>Dodaj notatkę</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MOJA NAUKA -->
+        <section class="page" id="learning">
+            <div class="page-intro">
+                <h2>Moja nauka</h2>
+                <p>Wszystkie języki, poziomy i Twoje postępy w jednym miejscu.</p>
+            </div>
+
+            <div class="language-banner">
+                <div>
+                    <span class="small-label">AKTUALNIE UCZYSZ SIĘ</span>
+                    <h2>🇪🇸 Hiszpański</h2>
+                    <p>Twój ogólny postęp w nauce języka.</p>
+                </div>
+                <div class="overall-progress">
+                    <strong>42%</strong>
+                    <span>ogólny postęp</span>
+                </div>
+            </div>
+
+            <div class="section-heading">
+                <div><h2>Poziomy zaawansowania</h2><p>Wybierz poziom, aby zobaczyć jego działy.</p></div>
+            </div>
+
+            <div class="levels-grid">
+                <div class="level-card">
+                    <div class="level-top"><span class="level-label green-label">PODSTAWOWY</span><strong>A1</strong></div>
+                    <h3>Początkujący</h3><p>Podstawowe słownictwo i komunikacja.</p>
+                    <div class="progress-track"><div class="progress-value green-fill" style="width:100%"></div></div>
+                    <span class="level-progress">100% ukończono</span>
+                    <button class="secondary-button level-button" data-level="A1">Otwórz poziom →</button>
+                </div>
+                <div class="level-card selected-level">
+                    <div class="level-top"><span class="level-label blue-label">PODSTAWOWY</span><strong>A2</strong></div>
+                    <h3>Niższy średniozaawansowany</h3><p>Codzienne sytuacje i rozwijanie wypowiedzi.</p>
+                    <div class="progress-track"><div class="progress-value blue-fill" style="width:65%"></div></div>
+                    <span class="level-progress">65% ukończono</span>
+                    <button class="primary-button level-button" data-level="A2">Otwórz poziom →</button>
+                </div>
+                <div class="level-card">
+                    <div class="level-top"><span class="level-label purple-label">ŚREDNIOZAAWANSOWANY</span><strong>B1</strong></div>
+                    <h3>Średniozaawansowany</h3><p>Samodzielna komunikacja w wielu sytuacjach.</p>
+                    <div class="progress-track"><div class="progress-value purple-fill" style="width:20%"></div></div>
+                    <span class="level-progress">20% ukończono</span>
+                    <button class="secondary-button level-button" data-level="B1">Otwórz poziom →</button>
+                </div>
+                <div class="level-card">
+                    <div class="level-top"><span class="level-label orange-label">ŚREDNIOZAAWANSOWANY</span><strong>B2</strong></div>
+                    <h3>Wyższy średniozaawansowany</h3><p>Płynniejsze i bardziej złożone wypowiedzi.</p>
+                    <div class="progress-track"><div class="progress-value orange-fill" style="width:0%"></div></div>
+                    <span class="level-progress">0% ukończono</span>
+                    <button class="secondary-button level-button" data-level="B2">Otwórz poziom →</button>
+                </div>
+                <div class="level-card">
+                    <div class="level-top"><span class="level-label pink-label">ZAAWANSOWANY</span><strong>C1</strong></div>
+                    <h3>Zaawansowany</h3><p>Swobodne posługiwanie się językiem.</p>
+                    <div class="progress-track"><div class="progress-value pink-fill" style="width:0%"></div></div>
+                    <span class="level-progress">0% ukończono</span>
+                    <button class="secondary-button level-button" data-level="C1">Otwórz poziom →</button>
+                </div>
+                <div class="level-card">
+                    <div class="level-top"><span class="level-label gray-label">BIEGŁY</span><strong>C2</strong></div>
+                    <h3>Biegły</h3><p>Pełna swoboda i precyzja językowa.</p>
+                    <div class="progress-track"><div class="progress-value gray-fill" style="width:0%"></div></div>
+                    <span class="level-progress">0% ukończono</span>
+                    <button class="secondary-button level-button" data-level="C2">Otwórz poziom →</button>
+                </div>
+            </div>
+
+            <div class="surface-card level-details" id="level-details">
+                <div class="card-heading"><div><h3 id="level-title">Poziom A2 – działy</h3><p>Monitoruj postępy w poszczególnych obszarach.</p></div></div>
+                <div class="topic-list">
+                    <div class="topic-row"><div><strong>Gramatyka</strong><span>Odmiana czasowników, czasy przeszłe</span></div><strong>70%</strong><div class="mini-track"><div class="progress-value blue-fill" style="width:70%"></div></div></div>
+                    <div class="topic-row"><div><strong>Słownictwo</strong><span>Codzienne życie, podróże, jedzenie</span></div><strong>55%</strong><div class="mini-track"><div class="progress-value purple-fill" style="width:55%"></div></div></div>
+                    <div class="topic-row"><div><strong>Czytanie</strong><span>Rozumienie tekstów</span></div><strong>80%</strong><div class="mini-track"><div class="progress-value green-fill" style="width:80%"></div></div></div>
+                    <div class="topic-row"><div><strong>Słuchanie</strong><span>Rozumienie wypowiedzi</span></div><strong>40%</strong><div class="mini-track"><div class="progress-value orange-fill" style="width:40%"></div></div></div>
+                    <div class="topic-row"><div><strong>Pisanie i mówienie</strong><span>Tworzenie własnych wypowiedzi</span></div><strong>60%</strong><div class="mini-track"><div class="progress-value pink-fill" style="width:60%"></div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MOJE ZESTAWY -->
+         <!-- SŁÓWKO DNIA -->
+<section class="page" id="dailyWord">
+
+    <div class="page-intro">
+        <h2>Słówko dnia</h2>
+        <p>Codziennie poznawaj nowe słowa i wyrażenia w wybranych językach.</p>
+    </div>
+
+    <div class="daily-word-toolbar">
+        <div>
+            <span class="small-label">WYBIERZ JĘZYK</span>
+            <select id="daily-word-language">
+                <option value="es">🇪🇸 Hiszpański</option>
+                <option value="en">🇬🇧 Angielski</option>
+                <option value="it">🇮🇹 Włoski</option>
+                <option value="de">🇩🇪 Niemiecki</option>
+                <option value="fr">🇫🇷 Francuski</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="surface-card daily-word-card">
+
+        <div class="daily-word-card-top">
+            <span class="small-label">DZISIEJSZE SŁÓWKO</span>
+
+            <button
+                type="button"
+                id="daily-word-bookmark"
+                class="daily-word-bookmark"
+                title="Zapisz słówko"
+                aria-label="Zapisz słówko"
+            >
+                <svg viewBox="0 0 24 24">
+                    <path d="M6 3h12v18l-6-4-6 4z"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="daily-word-content">
+            <span id="daily-word-date" class="daily-word-date"></span>
+
+            <h2 id="daily-word-name">Hola</h2>
+
+            <h3 id="daily-word-translation">Cześć</h3>
+
+            <span id="daily-word-part" class="daily-word-part">
+                Wykrzyknik
+            </span>
+        </div>
+
+        <div class="daily-word-example">
+            <span class="small-label">PRZYKŁAD UŻYCIA</span>
+
+            <p id="daily-word-sentence">
+                ¡Hola! ¿Cómo estás?
+            </p>
+
+            <p id="daily-word-sentence-translation">
+                Cześć! Jak się masz?
+            </p>
+        </div>
+
+    </div>
+
+    <div class="section-heading">
+        <div>
+            <h2>Zapisane słówka</h2>
+            <p>Twoja osobista kolekcja słówek.</p>
+        </div>
+    </div>
+
+    <div id="daily-word-saved" class="daily-word-saved">
+        <div class="surface-card">
+            <p>Nie masz jeszcze zapisanych słówek.</p>
+        </div>
+    </div>
+
+</section>
+        <section class="page" id="sets">
+            
+
+            <div class="surface-card set-form hidden" id="set-form">
+                <h3>Utwórz nowy zestaw</h3>
+                <p>Podaj nazwę i wybierz język lub przedmiot.</p>
+                <form id="new-set-form">
+                    <label for="set-name">Nazwa zestawu</label>
+                    <input id="set-name" type="text" placeholder="Np. Słówka na sprawdzian – rozdział 5" required>
+                    <label for="set-subject">Język lub przedmiot</label>
+                    <select id="set-subject">
+                        <option>Hiszpański</option><option>Angielski</option><option>Włoski</option><option>Inny przedmiot</option>
+                    </select>
+                    <div class="form-actions"><button type="button" class="secondary-button" id="cancel-set">Anuluj</button><button type="submit" class="primary-button">Utwórz zestaw</button></div>
+                </form>
+            </div>
+
+            <div class="sets-grid" id="sets-list">
+                <div class="set-card">
+                    <div class="set-card-icon purple">Aa</div><span class="set-subject">HISZPAŃSKI · A2</span>
+                    <h3>Słówka – rozdział 5</h3><p>32 zagadnienia · 12 opanowanych</p>
+                    <div class="progress-track"><div class="progress-value purple-fill" style="width:37.5%"></div></div>
+                    <button class="secondary-button">Otwórz zestaw →</button>
+                </div>
+                <div class="set-card">
+                    <div class="set-card-icon blue">文</div><span class="set-subject">HISZPAŃSKI · A2</span>
+                    <h3>Czasy przeszłe</h3><p>18 zagadnień · 8 opanowanych</p>
+                    <div class="progress-track"><div class="progress-value blue-fill" style="width:44%"></div></div>
+                    <button class="secondary-button">Otwórz zestaw →</button>
+                </div>
+                <div class="set-card">
+                    <div class="set-card-icon green">✎</div><span class="set-subject">ANGIELSKI · B1</span>
+                    <h3>Vocabulary – travel</h3><p>24 zagadnienia · 16 opanowanych</p>
+                    <div class="progress-track"><div class="progress-value green-fill" style="width:67%"></div></div>
+                    <button class="secondary-button">Otwórz zestaw →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ĆWICZENIA -->
+        
+<!-- ĆWICZENIA -->
+<section class="page" id="exercises">
+    <div class="page-intro">
+        <h2>Ćwiczenia</h2>
+        <p>Różne sposoby utrwalania wiedzy i sprawdzania swoich umiejętności.</p>
+    </div>
+
+    
+<div class="exercise-grid">
+
+    <div class="exercise-card exercise-card-clickable" data-exercise="flashcards">
+        <div class="exercise-icon blue">▤</div>
+        <h3>Fiszki</h3>
+        <p>Ucz się słówek i pojęć za pomocą pytań oraz odpowiedzi.</p>
+        <span>Powtarzanie materiału</span>
+    </div>
+
+    <div class="exercise-card exercise-card-clickable" data-exercise="quiz">
+        <div class="exercise-icon purple">✓</div>
+        <h3>Testy ABCD</h3>
+        <p>Sprawdzaj wiedzę, wybierając poprawną odpowiedź.</p>
+        <span>Testowanie wiedzy</span>
+    </div>
+
+    <div class="exercise-card exercise-card-clickable" data-exercise="gaps">
+        <div class="exercise-icon orange">✎</div>
+        <h3>Uzupełnianie luk</h3>
+        <p>Wpisuj brakujące słowa i ćwicz gramatykę.</p>
+        <span>Ćwiczenie gramatyczne</span>
+    </div>
+
+    <div class="exercise-card exercise-card-clickable" data-exercise="translation">
+        <div class="exercise-icon green">⇄</div>
+        <h3>Tłumaczenia</h3>
+        <p>Ćwicz tłumaczenie zdań i pojedynczych wyrażeń.</p>
+        <span>Praktyczne zastosowanie</span>
+    </div>
+
+</div>
+
+
+      
+      
+    
+
+<div id="ld-exercise-workspace"></div>
+</section>
+
+
+        <!-- KALENDARZ -->
+        
+        <section class="page" id="calendar">
+    <div class="page-header">
+        <div>
+            <h1>Kalendarz</h1>
+            <p>Planuj swoje zajęcia, naukę i codzienne wydarzenia.</p>
+        </div>
+    </div>
+
+    <div class="calendar-container">
+
+        <div class="calendar-toolbar">
+            <div class="calendar-navigation">
+                
+                <button id="calendar-prev" class="calendar-nav-btn">‹</button>
+                <button id="calendar-today" class="calendar-today-btn">Dzisiaj</button>
+                <button id="calendar-next" class="calendar-nav-btn">›</button>
+                <h2 id="calendar-week-title">Ten tydzień</h2>
+
+<div class="calendar-view-switch">
+    <button class="calendar-view-btn active" data-view="week">Tydzień</button>
+    <button class="calendar-view-btn" data-view="month">Miesiąc</button>
+    <button class="calendar-view-btn" data-view="year">Rok</button>
+</div>
+            </div>
+
+            <div class="calendar-year-jump">
+    <input
+        type="number"
+        id="calendar-year-input"
+        min="1900"
+        max="2100"
+        placeholder="Rok"
+        aria-label="Wybierz rok"
+    >
+    <button id="calendar-year-go" type="button">
+        Przejdź
+    </button>
+</div>
+
+            <button id="calendar-add" class="calendar-add-btn">
+                + Dodaj wydarzenie
+            </button>
+        </div>
+
+        <div class="calendar-scroll">
+            <div class="calendar-grid">
+
+                <div class="calendar-header">
+                    <div class="calendar-time-heading"></div>
+                    <div id="calendar-days" class="calendar-days"></div>
+                </div>
+
+                <div class="calendar-body">
+                    <div id="calendar-hours" class="calendar-hours"></div>
+                    <div id="calendar-tracks" class="calendar-tracks"></div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Okno dodawania i edycji wydarzeń -->
+    <div class="calendar-modal" id="calendar-modal" hidden>
+        <div class="calendar-modal-content">
+
+            <div class="calendar-modal-header">
+                <h2 id="calendar-modal-title">Nowe wydarzenie</h2>
+                <button type="button" id="calendar-close" class="calendar-close">×</button>
+            </div>
+
+            <form id="calendar-event-form">
+
+                <label for="calendar-event-name">Nazwa wydarzenia</label>
+                <input type="text" id="calendar-event-name"
+                       placeholder="Np. Hiszpański – gramatyka" required>
+
+                <label for="calendar-event-date">Data</label>
+                <input type="date" id="calendar-event-date" required>
+
+                <div class="calendar-form-row">
+                    <div>
+                        <label for="calendar-event-start">Od</label>
+                        <input type="time" id="calendar-event-start" value="10:00" required>
+                    </div>
+
+                    <div>
+                        <label for="calendar-event-end">Do</label>
+                        <input type="time" id="calendar-event-end" value="11:00" required>
+                    </div>
+                </div>
+
+                <label for="calendar-event-category">Kategoria</label>
+                <select id="calendar-event-category">
+                    <option value="study">Nauka</option>
+                    <option value="university">Zajęcia na UW</option>
+                    <option value="exam">Sprawdzian / kolokwium</option>
+                    <option value="personal">Własne</option>
+                    <option value="important">Ważne</option>
+                </select>
+
+                <label for="calendar-event-description">Opis (opcjonalnie)</label>
+                <textarea id="calendar-event-description"
+                          placeholder="Dodatkowe informacje..."></textarea>
+
+                <div class="calendar-modal-actions">
+                    <button type="button" id="calendar-delete"
+                            class="calendar-delete-btn" hidden>
+                        Usuń
+                    </button>
+
+                    <button type="submit" class="calendar-save-btn">
+                        Zapisz wydarzenie
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</section>
+
+       <section class="page" id="notes">
+    <div class="page-intro">
+        <h2>Notatki</h2>
+        <p>Szybkie zapiski z zajęć, wykładów i nauki języków z automatycznym zapisem.</p>
+    </div>
+
+    <div class="ld-notes-app">
+        <aside class="ld-notes-sidebar">
+            <div class="ld-notes-sidebar-top">
+                <input type="text" id="ld-notes-search" placeholder="Szukaj notatki..." aria-label="Szukaj notatki">
+                <button type="button" id="ld-notes-new" class="primary-button">+ Nowa</button>
+            </div>
+
+            <div class="ld-notes-pills" id="ld-notes-filter-pills" role="tablist" aria-label="Filtr kategorii"></div>
+            <div id="ld-notes-list" class="ld-notes-list"></div>
+        </aside>
+
+        <div class="ld-notes-editor" id="ld-notes-dropzone">
+            <div class="ld-notes-editor-top">
+                <div class="ld-notes-pills" id="ld-note-cat-pills" role="radiogroup" aria-label="Kategoria notatki"></div>
+
+               <div class="ld-cat-creator" id="ld-cat-creator">
+                    <button type="button" id="ld-add-cat-btn" class="ld-pill ld-pill-add">+ Kategoria</button>
+                    <div class="ld-cat-inline" id="ld-cat-inline" hidden>
+                        <input type="text" id="ld-cat-input" placeholder="Nazwa..." maxlength="20">
+                        <div class="ld-cat-colors" id="ld-cat-colors" role="radiogroup" aria-label="Kolor kategorii"></div>
+                        <button type="button" id="ld-cat-save" class="ld-pill active">Dodaj</button>
+                    </div>
+                </div> <!-- <--- TEGO BRAKOWAŁO -->
+
+                <span id="ld-note-saved" class="ld-note-saved">Zapisano</span>
+
+                <button type="button" id="ld-note-attach-btn" class="ld-attach-btn" title="Dodaj plik lub obrazek">📎 Załącznik</button>
+                <input type="file" id="ld-note-file-input" accept="image/*,.pdf" multiple hidden>
+
+                <button type="button" id="ld-note-delete" class="danger-button">Usuń</button>
+            </div>
+
+            <input type="text" id="ld-note-title" placeholder="Tytuł notatki...">
+            <textarea id="ld-note-body" placeholder="Zacznij pisać, wklej zrzut ekranu (Ctrl+V / Cmd+V) lub przeciągnij plik tutaj..."></textarea>
+
+            <div id="ld-note-attachments" class="ld-note-attachments"></div>
+        </div>
+    </div>
+</section>
+
+        <!-- STATYSTYKI -->
+        <section class="page" id="statistics">
+            <div class="page-intro"><h2>Statystyki</h2><p>Obserwuj swoje postępy i historię nauki.</p></div>
+            <div class="stats-grid">
+                <div class="stat-card"><div class="stat-icon blue">◈</div><span class="stat-label">Ogólny progres</span><strong>42%</strong><span class="stat-caption">Wszystkie poziomy</span></div>
+                <div class="stat-card"><div class="stat-icon purple">✓</div><span class="stat-label">Wykonane testy</span><strong>12</strong><span class="stat-caption">Łącznie</span></div>
+                <div class="stat-card"><div class="stat-icon green">Aa</div><span class="stat-label">Opanowane słówka</span><strong>156</strong><span class="stat-caption">Wszystkie zestawy</span></div>
+                <div class="stat-card"><div class="stat-icon orange">↗</div><span class="stat-label">Dni nauki</span><strong>5</strong><span class="stat-caption">Aktualna seria</span></div>
+            </div>
+        </section>
+
+        <!-- USTAWIENIA -->
+<section class="page" id="settings">
+
+    <div class="page-intro">
+        <h2>Ustawienia</h2>
+        <p>Dostosuj LinguaDesk do swoich potrzeb i sposobu nauki.</p>
+    </div>
+
+    <div class="settings-layout">
+
+        <div class="settings-group">
+            <div class="settings-group-heading">
+                <span class="settings-group-icon">◐</span>
+                <div>
+                    <h3>Wygląd aplikacji</h3>
+                    <p>Dostosuj wygląd swojej przestrzeni.</p>
+                </div>
+            </div>
+
+            <div class="settings-card">
+
+                <!-- MOTYW: przełącznik segmentowy (Jasny / Ciemny) -->
+                <div class="setting-row">
+                    <div class="setting-description">
+                        <strong>Motyw aplikacji</strong>
+                        <span>Wybierz jasny lub ciemny wygląd.</span>
+                    </div>
+                    <div class="ld-segmented" role="radiogroup" aria-label="Motyw aplikacji">
+                        <div class="ld-segmented-thumb"></div>
+                        <button type="button" class="ld-seg-btn active" data-theme="light">Jasny</button>
+                        <button type="button" class="ld-seg-btn" data-theme="dark">Ciemny</button>
+                    </div>
+                </div>
+
+                <!-- KOLOR AKCENTU: pozioma paleta 8 kółek bez napisów -->
+                <div class="setting-row">
+                    <div class="setting-description">
+                        <strong>Kolor akcentu</strong>
+                        <span>Wybierz główny kolor aplikacji.</span>
+                    </div>
+                    <div class="ld-color-row" role="radiogroup" aria-label="Kolor akcentu">
+                        <button type="button" class="ld-swatch" data-accent="blue" style="--sw:#007aff" title="Niebieski" aria-label="Niebieski"></button>
+                        <button type="button" class="ld-swatch active" data-accent="purple" style="--sw:#7c6cf0" title="Fioletowy" aria-label="Fioletowy"></button>
+                        <button type="button" class="ld-swatch" data-accent="pink" style="--sw:#ff2d55" title="Różowy" aria-label="Różowy"></button>
+                        <button type="button" class="ld-swatch" data-accent="red" style="--sw:#ff3b30" title="Czerwony" aria-label="Czerwony"></button>
+                        <button type="button" class="ld-swatch" data-accent="orange" style="--sw:#ff9500" title="Pomarańczowy" aria-label="Pomarańczowy"></button>
+                        <button type="button" class="ld-swatch" data-accent="yellow" style="--sw:#ffcc00" title="Żółty" aria-label="Żółty"></button>
+                        <button type="button" class="ld-swatch" data-accent="green" style="--sw:#34c759" title="Zielony" aria-label="Zielony"></button>
+                        <button type="button" class="ld-swatch" data-accent="graphite" style="--sw:#8e8e93" title="Grafitowy" aria-label="Grafitowy"></button>
+                    </div>
+                </div>
+
+                <!-- JĘZYK: pastylka -->
+                <div class="setting-row">
+                    <div class="setting-description">
+                        <strong>Język interfejsu</strong>
+                        <span>Język menu i komunikatów aplikacji.</span>
+                    </div>
+                    <div class="ld-lang-pill" title="Więcej języków wkrótce">
+                        <span>Polski</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="settings-group">
+            <div class="settings-group-heading">
+                <span class="settings-group-icon">▤</span>
+                <div>
+                    <h3>Dane i prywatność</h3>
+                    <p>Zarządzaj swoimi danymi zapisanymi w aplikacji.</p>
+                </div>
+            </div>
+
+            <div class="settings-card">
+
+                <div class="setting-row">
+                    <div class="setting-description">
+                        <strong>Eksport danych</strong>
+                        <span>Zapisz kopię swoich danych na komputerze.</span>
+                    </div>
+                    <button class="secondary-button" id="setting-export">
+                        Eksportuj dane
+                    </button>
+                </div>
+
+                <div class="setting-row">
+                    <div class="setting-description">
+                        <strong>Reset postępów nauki</strong>
+                        <span>Usuń zapisane postępy i historię aktywności.</span>
+                    </div>
+                    <button class="danger-button" id="setting-reset">
+                        Resetuj postępy
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="settings-footer">
+            <span>LinguaDesk</span>
+            <span>Twoja przestrzeń. Twój sposób nauki.</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- WORDRUSH (GRA SŁOWNA) -->
+        <section class="page" id="wordrush">
+            <div class="page-intro">
+                <h2>WordRush</h2>
+                <p>Odgadnij 5-literowe słowo w 6 próbach bez dziennych limitów i poznaj jego znaczenie.</p>
+            </div>
+
+            <div class="ld-wordle-card">
+               <div class="ld-wordle-header">
+                    <div>
+                        <h3>Zagraj rundę</h3>
+                        <p>Wybierz język i wpisuj litery z klawiatury.</p>
+                    </div>
+                    <div class="ld-wordle-controls">
+                       <select id="ld-wordle-lang" aria-label="Wybierz język">
+                            <option value="en">🇬🇧 Angielski</option>
+                            <option value="es">🇪🇸 Hiszpański</option>
+                            <option value="de">🇩🇪 Niemiecki</option>
+                            <option value="pl">🇵🇱 Polski</option>
+                        </select>
+                       <button type="button" id="ld-wordle-sound-btn" class="ld-wordle-sound-btn" title="Włącz/wyłącz dźwięki" aria-label="Dźwięki"></button>
+                        <button type="button" id="ld-wordle-hint-btn" class="ld-wordle-hint-btn" title="Pokaż podpowiedź">💡 Podpowiedź</button>
+                        <button type="button" id="ld-wordle-new">Nowa gra</button>
+                    </div>
+                </div>
+
+                <div id="ld-wordle-status" class="ld-wordle-status" aria-live="polite"></div>
+                <div id="ld-wordle-hint-box" class="ld-wordle-hint-box" hidden></div>
+                <div id="ld-wordle-board" class="ld-wordle-board"></div>
+                <div id="ld-wordle-keyboard" class="ld-wordle-keyboard"></div>
+            </div>
+        </section>
+
+     <footer class="ld-footer">
+        <div class="ld-footer-grid">
+            <div class="ld-fcol">
+                <h4>Nauka</h4>
+                <a href="#sets" data-footer-go="sets">Moje zestawy</a>
+                <a href="#calendar" data-footer-go="calendar">Kalendarz nauki</a>
+                <a href="#levels" data-footer-go="levels">Poziomy A1–C2</a>
+                <a href="#dashboard" data-footer-go="dashboard">Pulpit główny</a>
+                <a href="#wordrush" data-footer-go="wordrush">WordRush</a>
+            </div>
+
+            <div class="ld-fcol">
+                <h4>Twoje konto</h4>
+                <a href="#account" data-footer-go="account">Mój profil</a>
+                <a href="#settings" data-footer-go="settings">Ustawienia</a>
+                <a href="#settings" id="footer-export">Eksport danych</a>
+                <a href="#settings" id="footer-reset">Reset postępów</a>
+            </div>
+
+            <div class="ld-fcol">
+                <h4>Informacje</h4>
+                <span>LinguaDesk v2.0</span>
+                <span>Dane w przeglądarce</span>
+                <span>Użytek osobisty</span>
+                <span>Dostępność offline</span>
+            </div>
+
+            <div class="ld-fcol">
+                <h4>Kontakt</h4>
+                <button type="button" class="ld-copy-email" data-email="palabrakontakt@gmail.com">
+                    palabrakontakt@gmail.com
+                    <span class="ld-copy-tip">Kliknij, aby skopiować</span>
+                </button>
+                <p class="ld-contact-note">
+                    W celu zgłaszania błędów, propozycji ulepszeń, nawiązania współpracy lub w przypadku jakichkolwiek pytań skontaktuj się z nami pod powyższym adresem e-mail.
+                    <span>Chętnie pomożemy!</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="ld-footer-bottom">
+            <span>LinguaDesk © 2026 — Ucz się we własnym tempie.</span>
+        </div>
+    </footer>
+    </main>
+</div>
+
+<script src="script.js"></script>
+<script src="supabase-config.js"></script>
+<script src="account.js"></script>
+<script src="daily-session.js"></script>
+<script src="exercises-extra.js"></script>
+<script src="dashboard-live.js"></script>
+<script src="logo.js"></script>
+<script src="study-tools.js"></script>
+<script src="srs-review.js"></script>
+<script src="a11y-theme.js"></script>
+<script src="wordrush-words.js"></script>
+<script src="wordrush-7.js"></script>
+<script src="stats-page.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    /* 1. PANEL WYSUWANY Z PRAWEJ ŚCIANY (U) */
+    const avatar = document.querySelector(".topbar .avatar");
+    if (avatar && !document.querySelector(".ld-avatar-drawer")) {
+        avatar.style.cursor = "pointer";
+
+        const drawer = document.createElement("div");
+        drawer.className = "ld-avatar-drawer";
+        drawer.innerHTML = `
+            <button type="button" class="ld-avatar-menu-item" data-action="account">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                Moje konto
+            </button>
+            <div class="ld-avatar-menu-divider"></div>
+            <button type="button" class="ld-avatar-menu-item" data-action="settings">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09c-.658.003-1.25.396-1.51 1z"></path>
+                </svg>
+                Ustawienia
+            </button>
+        `;
+        document.body.appendChild(drawer);
+
+        let hideTimer;
+        function openDrawer() {
+            clearTimeout(hideTimer);
+            const rect = avatar.getBoundingClientRect();
+            drawer.style.top = (rect.bottom + 8) + "px";
+            drawer.classList.add("is-open");
+        }
+        function closeDrawerSoon() {
+            hideTimer = setTimeout(() => drawer.classList.remove("is-open"), 160);
+        }
+
+        avatar.addEventListener("mouseenter", openDrawer);
+        avatar.addEventListener("mouseleave", closeDrawerSoon);
+        drawer.addEventListener("mouseenter", () => clearTimeout(hideTimer));
+        drawer.addEventListener("mouseleave", closeDrawerSoon);
+
+        avatar.addEventListener("click", (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            if (drawer.classList.contains("is-open")) drawer.classList.remove("is-open");
+            else openDrawer();
+        });
+
+        drawer.addEventListener("click", (e) => {
+            const btn = e.target.closest(".ld-avatar-menu-item");
+            if (!btn) return;
+            drawer.classList.remove("is-open");
+            const settingsLink = document.querySelector('.nav-link[data-page="settings"]');
+            if (settingsLink) settingsLink.click();
+        });
+
+        document.addEventListener("click", (e) => {
+            if (!drawer.contains(e.target) && !avatar.contains(e.target)) {
+                drawer.classList.remove("is-open");
+            }
+        });
+    }
+/* 2. USTAWIENIA: MOTYW + PALETA 8 KOLORÓW */
+    const ACCENTS = {
+        blue: "#007aff",
+        purple: "#7c6cf0",
+        pink: "#ff2d55",
+        red: "#ff3b30",
+        orange: "#ff9500",
+        yellow: "#ffcc00",
+        green: "#34c759",
+        graphite: "#8e8e93"
+    };
+
+    const seg = document.querySelector(".ld-segmented");
+    const segBtns = document.querySelectorAll(".ld-seg-btn");
+    const swatches = document.querySelectorAll(".ld-swatch");
+
+    function setTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        document.body.classList.toggle("dark-theme", theme === "dark");
+        if (seg) seg.classList.toggle("is-dark", theme === "dark");
+        segBtns.forEach((b) => b.classList.toggle("active", b.dataset.theme === theme));
+        localStorage.setItem("ld_theme", theme);
+        patchSetsUI();
+    }
+
+    function setAccent(name) {
+        const hex = ACCENTS[name] || ACCENTS.purple;
+        document.documentElement.style.setProperty("--accent", hex);
+        document.documentElement.style.setProperty("--accent-color", hex);
+        document.documentElement.style.setProperty("--primary-color", hex);
+        swatches.forEach((s) => s.classList.toggle("active", s.dataset.accent === name));
+        localStorage.setItem("ld_accent", name);
+        patchSetsUI();
+    }
+
+    function patchSetsUI() {
+        const sets = document.querySelector("#sets");
+        if (!sets) return;
+
+        const accent = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#7c6cf0";
+
+        // 1. Pigułka "3 zestawy | 13 fiszek" -> aktualny kolor akcentu
+        sets.querySelectorAll("strong, b, h2, h3, span, div").forEach((el) => {
+            if (el.children.length > 0 || el.closest(".sets-grid")) return;
+            const txt = el.textContent.trim().toLowerCase();
+            if (txt === "zestawy" || txt === "fiszek" || /^\d+$/.test(txt)) {
+                el.style.setProperty("background", "none", "important");
+                el.style.setProperty("-webkit-background-clip", "border-box", "important");
+                el.style.setProperty("color", accent, "important");
+                el.style.setProperty("-webkit-text-fill-color", accent, "important");
+                if (txt === "zestawy" || txt === "fiszek") {
+                    el.style.setProperty("opacity", "0.82", "important");
+                }
+            }
+        });
+
+        // 2. Karty zestawów: dyskretny szary przycisk "×" oraz zielony pasek postępu
+        const grid = sets.querySelector(".sets-grid");
+        if (!grid) return;
+
+        grid.querySelectorAll("button").forEach((btn) => {
+            const label = (btn.textContent || "").trim();
+            const aria = (btn.getAttribute("aria-label") || "").toLowerCase();
+            const title = (btn.getAttribute("title") || "").toLowerCase();
+            const rect = btn.getBoundingClientRect();
+            const isClose =
+                label === "×" || label === "x" || label === "X" || label === "✕" ||
+                aria.includes("usu") || title.includes("usu") ||
+                (rect.width > 0 && rect.width <= 44 && rect.height <= 44);
+
+            if (isClose) {
+                btn.style.setProperty("background", "rgba(255, 255, 255, 0.08)", "important");
+                btn.style.setProperty("color", "#a1a1a6", "important");
+                btn.style.setProperty("border", "1px solid rgba(255, 255, 255, 0.14)", "important");
+                btn.style.setProperty("box-shadow", "none", "important");
+            }
+        });
+
+        grid.querySelectorAll("div, span").forEach((el) => {
+            if (el.closest("button") || el.children.length > 0) return;
+            const rect = el.getBoundingClientRect();
+            if (rect.height >= 3 && rect.height <= 14 && rect.width >= 30) {
+                el.style.setProperty("background", "linear-gradient(90deg, #30d158, #34c759)", "important");
+                el.style.setProperty("box-shadow", "0 0 8px rgba(48, 209, 88, 0.35)", "important");
+            }
+        });
+    }
+
+    setTheme(localStorage.getItem("ld_theme") || "light");
+    setAccent(localStorage.getItem("ld_accent") || "purple");
+
+    segBtns.forEach((btn) => btn.addEventListener("click", () => setTheme(btn.dataset.theme)));
+    swatches.forEach((sw) => sw.addEventListener("click", () => setAccent(sw.dataset.accent)));
+
+    // Pilnuje kart zestawów po przełączeniu zakładki lub dynamicznym wyrenderowaniu
+    setInterval(() => {
+        const sets = document.querySelector("#sets");
+        if (sets && getComputedStyle(sets).display !== "none") {
+            patchSetsUI();
+        }
+    }, 300);
+});
+document.querySelectorAll(".ld-ftab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+            const target = tab.dataset.ftab;
+            document.querySelectorAll(".ld-ftab").forEach((t) => t.classList.toggle("active", t === tab));
+            document.querySelectorAll(".ld-fpanel").forEach((p) => p.classList.toggle("active", p.dataset.fpanel === target));
+        });
+    });
+
+    /* 3. NAWIGACJA W FOOTERZE + OKNO POTWIERDZENIA RESETU */
+function goToPage(page, fallbackText = "") {
+    // Specjalna obsługa dla "Mój profil" (szuflada awatara U)
+    if (page === "account") {
+        const drawerAcc = document.querySelector('.ld-avatar-menu-item[data-action="account"]');
+        if (drawerAcc) {
+            drawerAcc.click();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            return;
+        }
+    }
+
+    const keywordMap = {
+        sets: ["zestaw", "fiszki", "talie"],
+        calendar: ["kalendarz", "plan"],
+        levels: ["poziom", "a1", "a2", "b1", "b2", "c1", "c2", "ścieżk", "kurs", "lekcj"],
+        dashboard: ["pulpit", "start", "główn", "home", "dashboard"],
+        account: ["konto", "profil", "moje konto", "użytkownik"],
+        settings: ["ustawien", "wygląd"]
+    };
+
+    const keywords = [...(keywordMap[page] || []), fallbackText.toLowerCase()].filter(Boolean);
+
+    // 1. Szukamy po atrybutach
+    let navBtn = document.querySelector(
+        `[data-page="${page}"], [data-go="${page}"], [data-tab="${page}"], a[href="#${page}"], button[data-action="${page}"]`
+    );
+
+    // 2. Jeśli brak, szukamy w menu/sidebarze/headerze po tekście
+    if (!navBtn) {
+        const candidates = document.querySelectorAll(
+            "nav button, nav a, aside button, aside a, .sidebar button, .sidebar a, .ld-avatar-menu-item, header button, header a"
+        );
+        for (const el of candidates) {
+            if (el.closest(".ld-footer")) continue;
+            const txt = (el.textContent || "").trim().toLowerCase();
+            if (keywords.some((k) => txt.includes(k))) {
+                navBtn = el;
+                break;
+            }
+        }
+    }
+
+    if (navBtn) {
+        navBtn.click();
+    } else {
+        // 3. Fallback: przełączenie sekcji po id
+        const fallbackIds = page === "account" ? ["account", "profile", "konto", "profil"]
+                          : page === "levels"  ? ["levels", "poziomy", "progress", "course", "path"]
+                          : [page];
+        const target = fallbackIds.map((id) => document.getElementById(id)).find(Boolean);
+        if (target) {
+            document.querySelectorAll("main > section").forEach((sec) => {
+                sec.classList.toggle("active", sec === target);
+            });
+        }
+    }
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+document.querySelectorAll(".ld-footer a[data-footer-go]").forEach((link) => {
+    link.addEventListener("click", (e) => {
+        e.preventDefault();
+        goToPage(link.dataset.footerGo, link.textContent.trim());
+    });
+});
+
+document.getElementById("footer-export")?.addEventListener("click", (e) => {
+    e.preventDefault();
+    goToPage("settings", "ustawienia");
+    setTimeout(() => document.getElementById("setting-export")?.click(), 150);
+});
+
+// Okno potwierdzenia dla "Reset postępów" (w stylu macOS)
+function showResetConfirmModal(onConfirm) {
+    let overlay = document.getElementById("ld-reset-modal");
+    if (overlay) overlay.remove();
+
+    overlay = document.createElement("div");
+    overlay.id = "ld-reset-modal";
+    overlay.style.cssText = `
+        position: fixed; inset: 0; z-index: 99999;
+        display: flex; align-items: center; justify-content: center;
+        background: rgba(0, 0, 0, 0.45);
+        backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+        padding: 16px;
+    `;
+
+    const isDark = document.body.classList.contains("dark-theme") ||
+                   document.documentElement.getAttribute("data-theme") === "dark";
+
+    overlay.innerHTML = `
+        <div style="
+            width: 100%; max-width: 360px; padding: 24px; border-radius: 18px;
+            text-align: center;
+            background: ${isDark ? "rgba(30, 30, 34, 0.96)" : "rgba(255, 255, 255, 0.96)"};
+            color: ${isDark ? "#f5f5f7" : "#1d1d1f"};
+            border: 1px solid ${isDark ? "rgba(255,255,255,0.12)" : "rgba(0,0,0,0.08)"};
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+        ">
+            <h3 style="margin: 0 0 8px; font-size: 17px; font-weight: 700;">Zresetować postępy?</h3>
+            <p style="margin: 0 0 20px; font-size: 13.5px; line-height: 1.45; color: ${isDark ? "#a1a1a6" : "#6e6e73"};">
+                Czy na pewno chcesz to zrobić? Usuniesz zapisane postępy i historię aktywności.
+            </p>
+            <div style="display: flex; gap: 10px; justify-content: center;">
+                <button id="ld-reset-cancel" type="button" style="
+                    flex: 1; padding: 10px 14px; border-radius: 10px; font-size: 13.5px; font-weight: 600;
+                    cursor: pointer; border: 1px solid ${isDark ? "rgba(255,255,255,0.14)" : "rgba(0,0,0,0.12)"};
+                    background: ${isDark ? "rgba(255,255,255,0.06)" : "rgba(0,0,0,0.04)"};
+                    color: ${isDark ? "#f5f5f7" : "#1d1d1f"};
+                ">Anuluj</button>
+                <button id="ld-reset-confirm" type="button" style="
+                    flex: 1; padding: 10px 14px; border-radius: 10px; font-size: 13.5px; font-weight: 600;
+                    cursor: pointer; border: none;
+                    background: #ff3b30; color: #ffffff;
+                    box-shadow: 0 4px 12px rgba(255, 59, 48, 0.35);
+                ">Resetuj</button>
+            </div>
+        </div>
+    `;
+
+    document.body.appendChild(overlay);
+
+    const close = () => overlay.remove();
+    overlay.addEventListener("click", (e) => { if (e.target === overlay) close(); });
+    overlay.querySelector("#ld-reset-cancel").addEventListener("click", close);
+    overlay.querySelector("#ld-reset-confirm").addEventListener("click", () => {
+        close();
+        onConfirm();
+    });
+}
+
+document.getElementById("footer-reset")?.addEventListener("click", (e) => {
+    e.preventDefault();
+    showResetConfirmModal(() => {
+        goToPage("settings", "ustawienia");
+        setTimeout(() => document.getElementById("setting-reset")?.click(), 150);
+    });
+});
+
+/* 4. KOPIOWANIE ADRESU E-MAIL DO SCHOWKA */
+document.querySelectorAll(".ld-copy-email").forEach((btn) => {
+    const tip = btn.querySelector(".ld-copy-tip");
+    let timer;
+
+    btn.addEventListener("click", async () => {
+        const email = btn.dataset.email;
+        try {
+            await navigator.clipboard.writeText(email);
+        } catch {
+            const tmp = document.createElement("textarea");
+            tmp.value = email;
+            document.body.appendChild(tmp);
+            tmp.select();
+            document.execCommand("copy");
+            tmp.remove();
+        }
+
+        if (tip) tip.textContent = "✓ Skopiowano!";
+        btn.classList.add("is-copied");
+
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+            btn.classList.remove("is-copied");
+            if (tip) tip.textContent = "Kliknij, aby skopiować";
+        }, 2000);
+    });
+});
+
+/* 5. WORDRUSH – GRA SŁOWNA W 4 JĘZYKACH */
+(() => {
+    const WORDS = {
+        en: [
+            { word: "APPLE", hint: "jabłko" },
+            { word: "HOUSE", hint: "dom" },
+            { word: "WATER", hint: "woda" },
+            { word: "WORLD", hint: "świat" },
+            { word: "DREAM", hint: "sen / marzenie" },
+            { word: "SMILE", hint: "uśmiech" },
+            { word: "MUSIC", hint: "muzyka" },
+            { word: "LIGHT", hint: "światło" },
+            { word: "BREAD", hint: "chleb" },
+            { word: "CHAIR", hint: "krzesło" },
+            { word: "TABLE", hint: "stół" },
+            { word: "PHONE", hint: "telefon" },
+            { word: "WATCH", hint: "zegarek" },
+            { word: "GREEN", hint: "zielony" },
+            { word: "BLACK", hint: "czarny" },
+            { word: "WHITE", hint: "biały" },
+            { word: "NIGHT", hint: "noc" },
+            { word: "HEART", hint: "serce" },
+            { word: "MONEY", hint: "pieniądze" },
+            { word: "PAPER", hint: "papier" },
+            { word: "GLASS", hint: "szkło / szklanka" },
+            { word: "TRAIN", hint: "pociąg" },
+            { word: "PLANE", hint: "samolot" },
+            { word: "BEACH", hint: "plaża" },
+            { word: "CLOUD", hint: "chmura" },
+            { word: "STORM", hint: "burza" },
+            { word: "RIVER", hint: "rzeka" },
+            { word: "STONE", hint: "kamień" },
+            { word: "PLANT", hint: "roślina" },
+            { word: "HORSE", hint: "koń" },
+            { word: "TIGER", hint: "tygrys" },
+            { word: "SHARK", hint: "rekin" },
+            { word: "EAGLE", hint: "orzeł" },
+            { word: "SHEEP", hint: "owca" },
+            { word: "FRUIT", hint: "owoc" },
+            { word: "SUGAR", hint: "cukier" },
+            { word: "HONEY", hint: "miód" },
+            { word: "LEMON", hint: "cytryna" },
+            { word: "PIZZA", hint: "pizza" },
+            { word: "LUNCH", hint: "obiad" },
+            { word: "SLEEP", hint: "spać / sen" },
+            { word: "WRITE", hint: "pisać" },
+            { word: "SPEAK", hint: "mówić" },
+            { word: "LEARN", hint: "uczyć się" },
+            { word: "THINK", hint: "myśleć" },
+            { word: "HAPPY", hint: "szczęśliwy" },
+            { word: "QUIET", hint: "cichy" },
+            { word: "SMART", hint: "mądry" },
+            { word: "BRAVE", hint: "odważny" },
+            { word: "PEACE", hint: "pokój / spokój" }
+        ],
+        es: [
+            { word: "MUNDO", hint: "świat" },
+            { word: "LIBRO", hint: "książka" },
+            { word: "NOCHE", hint: "noc" },
+            { word: "VERDE", hint: "zielony" },
+            { word: "FELIZ", hint: "szczęśliwy" },
+            { word: "AMIGO", hint: "przyjaciel" },
+            { word: "PLAYA", hint: "plaża" },
+            { word: "COLOR", hint: "kolor" },
+            { word: "TARDE", hint: "popołudnie" },
+            { word: "LLAVE", hint: "klucz" },
+            { word: "LECHE", hint: "mleko" },
+            { word: "CARNE", hint: "mięso" },
+            { word: "QUESO", hint: "ser" },
+            { word: "HUEVO", hint: "jajko" },
+            { word: "ARROZ", hint: "ryż" },
+            { word: "FRUTA", hint: "owoc" },
+            { word: "LIMON", hint: "cytryna" },
+            { word: "PERRO", hint: "pies" },
+            { word: "GATOS", hint: "koty" },
+            { word: "TIGRE", hint: "tygrys" },
+            { word: "OVEJA", hint: "owca" },
+            { word: "PADRE", hint: "ojciec" },
+            { word: "MADRE", hint: "matka" },
+            { word: "MUJER", hint: "kobieta" },
+            { word: "CHICO", hint: "chłopak" },
+            { word: "CHICA", hint: "dziewczyna" },
+            { word: "RELOJ", hint: "zegarek" },
+            { word: "CARTA", hint: "list" },
+            { word: "SILLA", hint: "krzesło" },
+            { word: "TECHO", hint: "dach / sufit" },
+            { word: "PARED", hint: "ściana" },
+            { word: "SUELO", hint: "podłoga / ziemia" },
+            { word: "CIELO", hint: "niebo" },
+            { word: "FUEGO", hint: "ogień" },
+            { word: "VIENTO", hint: "wiatr" },
+            { word: "NUBES", hint: "chmury" },
+            { word: "PLAZA", hint: "plac" },
+            { word: "CALLE", hint: "ulica" },
+            { word: "HOTEL", hint: "hotel" },
+            { word: "BARCO", hint: "łódź / statek" },
+            { word: "COCHE", hint: "samochód" },
+            { word: "NEGRO", hint: "czarny" },
+            { word: "DULCE", hint: "słodki" },
+            { word: "JOVEN", hint: "młody" },
+            { word: "NUEVO", hint: "nowy" },
+            { word: "VIEJO", hint: "stary" },
+            { word: "COMER", hint: "jeść" },
+            { word: "BEBER", hint: "pić" },
+            { word: "VIVIR", hint: "żyć" },
+            { word: "SALUD", hint: "zdrowie" }
+        ].filter((item) => item.word.length === 5),
+        de: [
+            { word: "APFEL", hint: "jabłko" },
+            { word: "BLUME", hint: "kwiat" },
+            { word: "SONNE", hint: "słońce" },
+            { word: "NACHT", hint: "noc" },
+            { word: "TISCH", hint: "stół" },
+            { word: "MUSIK", hint: "muzyka" },
+            { word: "LICHT", hint: "światło" },
+            { word: "TRAUM", hint: "sen / marzenie" },
+            { word: "STUHL", hint: "krzesło" },
+            { word: "LAMPE", hint: "lampa" },
+            { word: "TASSE", hint: "filiżanka" },
+            { word: "TELLER", hint: "talerz" },
+            { word: "GABEL", hint: "widelec" },
+            { word: "HONIG", hint: "miód" },
+            { word: "MILCH", hint: "mleko" },
+            { word: "FISCH", hint: "ryba" },
+            { word: "VOGEL", hint: "ptak" },
+            { word: "PFERD", hint: "koń" },
+            { word: "KATZE", hint: "kot" },
+            { word: "STEIN", hint: "kamień" },
+            { word: "WOLKE", hint: "chmura" },
+            { word: "REGEN", hint: "deszcz" },
+            { word: "STURM", hint: "burza" },
+            { word: "FLUSS", hint: "rzeka" },
+            { word: "STRAND", hint: "plaża" },
+            { word: "STADT", hint: "miasto" },
+            { word: "PLATZ", hint: "plac" },
+            { word: "HOTEL", hint: "hotel" },
+            { word: "SCHIFF", hint: "statek" },
+            { word: "BRIEF", hint: "list" },
+            { word: "BLATT", hint: "liść / kartka" },
+            { word: "FARBE", hint: "kolor" },
+            { word: "DECKE", hint: "koc / sufit" },
+            { word: "JACKE", hint: "kurtka" },
+            { word: "HOSE", hint: "spodnie" },
+            { word: "SCHUH", hint: "but" },
+            { word: "KOPF", hint: "głowa" },
+            { word: "BRUST", hint: "klatka piersiowa" },
+            { word: "STIMME", hint: "głos" },
+            { word: "LIEBE", hint: "miłość" },
+            { word: "GLUCK", hint: "szczęście" },
+            { word: "ANGST", hint: "strach" },
+            { word: "RUHIG", hint: "spokojny" },
+            { word: "STARK", hint: "silny" },
+            { word: "KLEIN", hint: "mały" },
+            { word: "LEBEN", hint: "życie / żyć" },
+            { word: "LESEN", hint: "czytać" },
+            { word: "GEBEN", hint: "dawać" },
+            { word: "ESSEN", hint: "jeść" },
+            { word: "SEHEN", hint: "widzieć" }
+        ].filter((item) => item.word.length === 5),
+        pl: [
+            { word: "DRZWI", hint: "wejście do pokoju" },
+            { word: "CHLEB", hint: "pieczywo" },
+            { word: "KWIAT", hint: "roślina ozdobna" },
+            { word: "SERCE", hint: "symbol miłości" },
+            { word: "ZEGAR", hint: "mierzy czas" },
+            { word: "MOTYL", hint: "owad ze skrzydłami" },
+            { word: "DOMEK", hint: "mały dom" },
+            { word: "OKRES", hint: "przedział czasu" },
+            { word: "LAMPA", hint: "daje światło" },
+            { word: "BIURO", hint: "miejsce pracy" },
+            { word: "KLASA", hint: "sala w szkole" },
+            { word: "SKLEP", hint: "kupujesz tam rzeczy" },
+            { word: "TORBA", hint: "na zakupy lub ramię" },
+            { word: "KUBEK", hint: "do herbaty lub kawy" },
+            { word: "TALERZ", hint: "naczynie na obiad" },
+            { word: "MISKA", hint: "głębokie naczynie" },
+            { word: "OBRAZ", hint: "wisi na ścianie" },
+            { word: "DYWAN", hint: "leży na podłodze" },
+            { word: "FOTEL", hint: "wygodne siedzisko" },
+            { word: "SUFIT", hint: "nad twoją głową" },
+            { word: "DACHY", hint: "na szczycie domów" },
+            { word: "CHMUR", hint: "widać je na niebie" },
+            { word: "WIATR", hint: "powietrze w ruchu" },
+            { word: "BURZA", hint: "grzmoty i pioruny" },
+            { word: "RZEKA", hint: "płynie do morza" },
+            { word: "MORZE", hint: "duża słona woda" },
+            { word: "WYSPY", hint: "ląd otoczony wodą" },
+            { word: "LASER", hint: "skupiona wiązka światła" },
+            { word: "SILNY", hint: "pełen mocy" },
+            { word: "M\u0104DRY", hint: "inteligentny" },
+            { word: "DOBRY", hint: "przeciwieństwo złego" },
+            { word: "N\u00d3\u017bKA", hint: "mała noga" },
+            { word: "R\u0118KAW", hint: "część bluzy lub koszuli" },
+            { word: "SZALIK", hint: "na szyję w zimie" },
+            { word: "CZAPKA", hint: "na głowę" },
+            { word: "BUTY", hint: "zakładasz na stopy" },
+            { word: "PISEK", hint: "małe ziarenka na plaży" },
+            { word: "TRAWA", hint: "zielona na łące" },
+            { word: "LISCIE", hint: "rosną na drzewach" },
+            { word: "OWOCE", hint: "np. jabłko i gruszka" },
+            { word: "MLEKO", hint: "biały napój" },
+            { word: "MAS\u0141O", hint: "smarujesz na chleb" },
+            { word: "CUKIER", hint: "słodki dodatek" },
+            { word: "KAKAO", hint: "czekoladowy napój" },
+            { word: "RY\u017bEM", hint: "np. potrawa z..." },
+            { word: "ZUPKA", hint: "mała zupa" },
+            { word: "PIZZA", hint: "włoski placek z serem" },
+            { word: "TORTY", hint: "słodkie na urodziny" },
+            { word: "MUZYK", hint: "gra na instrumencie" },
+            { word: "SPORT", hint: "aktywność fizyczna" }
+        ].filter((item) => item.word.length === 5)
+    };
+
+   const FLAGS = {
+        en: "🇬🇧",
+        es: "🇪🇸",
+        de: "🇩🇪",
+        pl: "🇵🇱"
+    };
+
+    const KB_BY_LANG = {
+        en: [
+            ["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "⌫"],
+            ["A", "S", "D", "F", "G", "H", "J", "K", "L"],
+            ["Z", "X", "C", "V", "B", "N", "M", "ENTER"]
+        ],
+        pl: [
+            ["Ą", "Ć", "Ę", "Ł", "Ń", "Ó", "Ś", "Ź", "Ż"],
+            ["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "⌫"],
+            ["A", "S", "D", "F", "G", "H", "J", "K", "L"],
+            ["Z", "X", "C", "V", "B", "N", "M", "ENTER"]
+        ],
+        es: [
+            ["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "⌫"],
+            ["A", "S", "D", "F", "G", "H", "J", "K", "L", "Ñ"],
+            ["Z", "X", "C", "V", "B", "N", "M", "ENTER"]
+        ],
+        de: [
+            ["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "⌫"],
+            ["A", "S", "D", "F", "G", "H", "J", "K", "L", "Ä", "Ö", "Ü"],
+            ["Z", "X", "C", "V", "B", "N", "M", "ß", "ENTER"]
+        ]
+    };
+
+    const VALID_LETTER_RE = {
+        en: /^[A-Z]$/,
+        pl: /^[A-ZĄĆĘŁŃÓŚŹŻ]$/,
+        es: /^[A-ZÑ]$/,
+        de: /^[A-ZÄÖÜß]$/
+    };
+
+    const boardEl = document.getElementById("ld-wordle-board");
+    const kbEl = document.getElementById("ld-wordle-keyboard");
+    const statusEl = document.getElementById("ld-wordle-status");
+    const langEl = document.getElementById("ld-wordle-lang");
+    const newBtn = document.getElementById("ld-wordle-new");
+    const hintBtn = document.getElementById("ld-wordle-hint-btn");
+    const hintBox = document.getElementById("ld-wordle-hint-box");
+    const soundBtn = document.getElementById("ld-wordle-sound-btn");
+    let soundEnabled = localStorage.getItem("ld_wr_sound") !== "off";
+    let audioCtx = null;
+
+    function getAudioCtx() {
+        if (!audioCtx) {
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+            if (Ctx) audioCtx = new Ctx();
+        }
+        return audioCtx;
+    }
+
+    function playTone(freq, duration = 0.06, type = "sine", vol = 0.06) {
+        if (!soundEnabled) return;
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        if (ctx.state === "suspended") ctx.resume();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime);
+        gain.gain.setValueAtTime(vol, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + duration);
+    }
+
+    function playSound(kind) {
+        if (!soundEnabled) return;
+        if (kind === "key") playTone(520, 0.035, "triangle", 0.04);
+        else if (kind === "del") playTone(320, 0.04, "triangle", 0.04);
+        else if (kind === "error") playTone(180, 0.14, "sawtooth", 0.05);
+        else if (kind === "win") {
+            playTone(523.25, 0.12, "sine", 0.08);
+            setTimeout(() => playTone(659.25, 0.12, "sine", 0.08), 110);
+            setTimeout(() => playTone(783.99, 0.22, "sine", 0.09), 220);
+        } else if (kind === "lose") {
+            playTone(280, 0.16, "triangle", 0.06);
+            setTimeout(() => playTone(210, 0.24, "triangle", 0.06), 160);
+        }
+    }
+
+    const SOUND_ICON_ON = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
+    const SOUND_ICON_OFF = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>`;
+
+    function updateSoundBtn() {
+        if (!soundBtn) return;
+        soundBtn.innerHTML = soundEnabled ? SOUND_ICON_ON : SOUND_ICON_OFF;
+        soundBtn.classList.toggle("is-muted", !soundEnabled);
+    }
+
+    updateSoundBtn();
+    if (soundBtn) {
+        soundBtn.addEventListener("click", () => {
+            soundEnabled = !soundEnabled;
+            localStorage.setItem("ld_wr_sound", soundEnabled ? "on" : "off");
+            updateSoundBtn();
+            if (soundEnabled) playSound("key");
+        });
+    }
+
+    if (!boardEl || !kbEl) return;
+
+    let currentLang = "en";
+    let secret = { word: "APPLE", hint: "jabłko" };
+    let row = 0;
+    let col = 0;
+    let guesses = [];
+    let gameOver = false;
+    let keyStates = {};
+    let startTime = Date.now();
+    let statusTimer = null;
+
+ const validWordCache = new Map();
+
+    async function isValidWord(guess, lang) {
+        const list = WORDS[lang] || [];
+        if (list.some((item) => item.word === guess)) return true;
+
+        const cacheKey = `${lang}:${guess}`;
+        if (validWordCache.has(cacheKey)) return validWordCache.get(cacheKey);
+
+        // Szybki filtr oczywistych śmieci (zawsze działa, także offline)
+        const hasVowel = /[AEIOUYĄĘÓÄÖÜ]/.test(guess);
+        const tripleSame = /(.)\1\1/.test(guess);
+        const uniqueLetters = new Set(guess).size;
+        if (!hasVowel || tripleSame || uniqueLetters < 3) {
+            validWordCache.set(cacheKey, false);
+            return false;
+        }
+
+        // Dla angielskiego: weryfikacja w darmowym słowniku (odrzuca FSDIJ, RAKSF itp.)
+        if (lang === "en") {
+            try {
+                const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${guess.toLowerCase()}`);
+                const exists = res.ok;
+                validWordCache.set(cacheKey, exists);
+                return exists;
+            } catch {
+                // Brak internetu – wracamy do podstawowego filtra
+                return true;
+            }
+        }
+
+        // Dla PL / ES / DE: odrzucamy zbitki 4+ spółgłosek pod rząd (np. FSDIJ ma 3, RAKSF ma 3)
+        const tooManyConsonants = /[^AEIOUYĄĘÓÄÖÜ]{4,}/.test(guess);
+        const result = !tooManyConsonants;
+        validWordCache.set(cacheKey, result);
+        return result;
+    }
+
+    function setStatus(msg, isError = false, autoReset = false) {
+        clearTimeout(statusTimer);
+        statusEl.textContent = msg;
+        statusEl.classList.toggle("is-error", isError);
+        if (autoReset) {
+            statusTimer = setTimeout(() => {
+                if (!gameOver) {
+                    statusEl.textContent = `Zgadnij słowo ${FLAGS[currentLang] || ""}`;
+                    statusEl.classList.remove("is-error");
+                }
+            }, 1800);
+        }
+    }
+
+    function formatTime(ms) {
+        const totalSec = Math.max(1, Math.floor(ms / 1000));
+        const min = Math.floor(totalSec / 60);
+        const sec = totalSec % 60;
+        return `${String(min).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+    }
+
+    function launchConfetti() {
+        const colors = ["#22c55e", "#f59e0b", "#7c6cf0", "#007aff", "#ff2d55", "#ffcc00"];
+        for (let i = 0; i < 65; i++) {
+            const piece = document.createElement("div");
+            piece.className = "ld-wr-confetti";
+            piece.style.left = Math.random() * 100 + "vw";
+            piece.style.background = colors[Math.floor(Math.random() * colors.length)];
+            piece.style.animationDuration = (1.8 + Math.random() * 1.4) + "s";
+            piece.style.animationDelay = (Math.random() * 0.4) + "s";
+            document.body.appendChild(piece);
+            setTimeout(() => piece.remove(), 3600);
+        }
+    }
+
+    function showResultModal(won) {
+        const existing = document.getElementById("ld-wr-modal-backdrop");
+        if (existing) existing.remove();
+
+        const elapsed = formatTime(Date.now() - startTime);
+        if (won) launchConfetti();
+
+        const backdrop = document.createElement("div");
+        backdrop.id = "ld-wr-modal-backdrop";
+        backdrop.className = "ld-wr-modal-backdrop";
+        backdrop.innerHTML = `
+            <div class="ld-wr-modal">
+                <div class="ld-wr-modal-emoji">${won ? "🎉" : "😔"}</div>
+                <h3>${won ? "Dobra robota!" : "Nie tym razem!"}</h3>
+                <p>${won ? "Udało Ci się odgadnąć hasło." : "Zabrakło prób — poniżej poprawne słowo:"}</p>
+                <div class="ld-wr-answer-box">${secret.word}</div>
+                <p style="margin-top:-8px;margin-bottom:18px;font-weight:600;">Znaczenie: ${secret.hint}</p>
+                <div class="ld-wr-stats">
+                    <div class="ld-wr-stat">
+                        <strong>${won ? row + 1 : "—"} / 6</strong>
+                        <span>Próby</span>
+                    </div>
+                    <div class="ld-wr-stat">
+                        <strong>${elapsed}</strong>
+                        <span>Czas</span>
+                    </div>
+                </div>
+                <button type="button" class="ld-wr-modal-btn" id="ld-wr-play-again">
+                    ${won ? "Zagraj ponownie" : "Spróbuj jeszcze raz"}
+                </button>
+            </div>
+        `;
+        document.body.appendChild(backdrop);
+
+        backdrop.querySelector("#ld-wr-play-again").addEventListener("click", () => {
+            backdrop.remove();
+            startNewGame();
+        });
+        backdrop.addEventListener("click", (e) => {
+            if (e.target === backdrop) backdrop.remove();
+        });
+    }
+
+    function buildBoard() {
+        boardEl.innerHTML = "";
+        for (let r = 0; r < 6; r++) {
+            const rowEl = document.createElement("div");
+            rowEl.className = "ld-wrow";
+            rowEl.id = `wrow-${r}`;
+            for (let c = 0; c < 5; c++) {
+                const tile = document.createElement("div");
+                tile.className = "ld-wtile";
+                tile.id = `wt-${r}-${c}`;
+                rowEl.appendChild(tile);
+            }
+            boardEl.appendChild(rowEl);
+        }
+    }
+
+    function buildKeyboard() {
+        kbEl.innerHTML = "";
+        (KB_BY_LANG[currentLang] || KB_BY_LANG.en).forEach((keys) => {
+            const rowEl = document.createElement("div");
+            rowEl.className = "ld-wkrow";
+            keys.forEach((k) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "ld-wkey" + (k === "ENTER" ? " wide key-enter" : k === "⌫" ? " wide" : "");
+                btn.textContent = k;
+                btn.dataset.key = k;
+                btn.addEventListener("click", () => handleKey(k));
+                rowEl.appendChild(btn);
+            });
+            kbEl.appendChild(rowEl);
+        });
+    }
+
+    function startNewGame() {
+        currentLang = langEl.value;
+        const list = WORDS[currentLang];
+        secret = list[Math.floor(Math.random() * list.length)];
+        row = 0;
+        col = 0;
+        guesses = Array.from({ length: 6 }, () => []);
+        gameOver = false;
+        keyStates = {};
+        startTime = Date.now();
+        if (hintBox) {
+            hintBox.hidden = true;
+            hintBox.textContent = "";
+        }
+        if (hintBtn) {
+            hintBtn.disabled = false;
+        }
+        buildBoard();
+        buildKeyboard();
+        setStatus(`Zgadnij słowo ${FLAGS[currentLang] || ""}`);
+    }
+
+    function shakeCurrentRow() {
+        const rowEl = document.getElementById(`wrow-${row}`);
+        if (!rowEl) return;
+        rowEl.classList.remove("shake");
+        void rowEl.offsetWidth; // reset animacji
+        rowEl.classList.add("shake");
+    }
+
+    function updateKeyColor(letter, state) {
+        const rank = { absent: 1, present: 2, correct: 3 };
+        if (!keyStates[letter] || rank[state] > rank[keyStates[letter]]) {
+            keyStates[letter] = state;
+            const btn = kbEl.querySelector(`[data-key="${letter}"]`);
+            if (btn) {
+                btn.classList.remove("absent", "present", "correct");
+                btn.classList.add(state);
+            }
+        }
+    }
+
+    async function submitGuess() {
+        if (col < 5) {
+            shakeCurrentRow();
+            playSound("error");
+            setStatus("Wpisz 5 liter!", true, true);
+            return;
+        }
+
+        const guess = guesses[row].join("");
+
+        // Blokada losowych / nieistniejących słów
+        const ok = await isValidWord(guess, currentLang);
+      if (!ok) {
+            shakeCurrentRow();
+            playSound("error");
+            setStatus("Słowo nie istnieje!", true, true);
+            return;
+        }
+
+        const target = secret.word;
+        const result = Array(5).fill("absent");
+        const remaining = target.split("");
+
+        for (let i = 0; i < 5; i++) {
+            if (guess[i] === target[i]) {
+                result[i] = "correct";
+                remaining[i] = null;
+            }
+        }
+        for (let i = 0; i < 5; i++) {
+            if (result[i] === "correct") continue;
+            const idx = remaining.indexOf(guess[i]);
+            if (idx !== -1) {
+                result[i] = "present";
+                remaining[idx] = null;
+            }
+        }
+
+        for (let i = 0; i < 5; i++) {
+            const tile = document.getElementById(`wt-${row}-${i}`);
+            tile.classList.add(result[i]);
+            updateKeyColor(guess[i], result[i]);
+        }
+
+        if (guess === target) {
+            gameOver = true;
+            playSound("win");
+            setStatus(`Brawo! „${target}”`);
+            setTimeout(() => showResultModal(true), 250);
+            return;
+        }
+
+        row++;
+        col = 0;
+
+        if (row >= 6) {
+            gameOver = true;
+            playSound("lose");
+            setStatus(`Hasło: „${target}”`);
+            setTimeout(() => showResultModal(false), 250);
+        } else {
+            setStatus(`Zgadnij słowo ${FLAGS[currentLang] || ""}`);
+        }
+    }
+
+    function handleKey(key) {
+        if (gameOver) return;
+
+        if (key === "ENTER") {
+            submitGuess();
+            return;
+        }
+        if (key === "⌫" || key === "BACKSPACE") {
+            if (col > 0) {
+                col--;
+                guesses[row].pop();
+                const tile = document.getElementById(`wt-${row}-${col}`);
+                tile.textContent = "";
+                tile.classList.remove("filled");
+                playSound("del");
+            }
+            return;
+        }
+        const letterRe = VALID_LETTER_RE[currentLang] || VALID_LETTER_RE.en;
+        if (letterRe.test(key) && col < 5) {
+            guesses[row][col] = key;
+            const tile = document.getElementById(`wt-${row}-${col}`);
+            tile.textContent = key;
+            tile.classList.add("filled");
+            playSound("key");
+            col++;
+        }
+    }
+
+    document.addEventListener("keydown", (e) => {
+        const sec = document.getElementById("wordrush");
+        if (!sec || !sec.classList.contains("active")) return;
+        if (e.ctrlKey || e.metaKey) return;
+
+        const k = e.key === "ß" ? "ß" : e.key.toUpperCase();
+        const letterRe = VALID_LETTER_RE[currentLang] || VALID_LETTER_RE.en;
+        if (k === "ENTER" || k === "BACKSPACE" || letterRe.test(k)) {
+            handleKey(k);
+        }
+    });
+
+    langEl.addEventListener("change", startNewGame);
+    newBtn.addEventListener("click", startNewGame);
+
+if (hintBtn && hintBox) {
+        hintBtn.addEventListener("click", () => {
+            if (gameOver || !secret || !secret.word) return;
+            const target = secret.word;
+            // Szukamy pozycji, których gracz jeszcze nie trafił na zielono
+            const unknownPositions = [];
+            for (let i = 0; i < 5; i++) {
+                const alreadyFound = document.querySelector(`.ld-wrow .ld-wtile.correct#wt-${row - 1}-${i}`) ||
+                    Array.from({ length: row }, (_, r) => document.getElementById(`wt-${r}-${i}`))
+                         .some((t) => t && t.classList.contains("correct"));
+                if (!alreadyFound) unknownPositions.push(i);
+            }
+            if (unknownPositions.length === 0) {
+                hintBox.textContent = "💡 Masz już wszystkie litery na zielono!";
+            } else {
+                const pos = unknownPositions[Math.floor(Math.random() * unknownPositions.length)];
+                hintBox.textContent = `💡 Podpowiedź: ${pos + 1}. litera to „${target[pos]}”`;
+            }
+            hintBox.hidden = false;
+            hintBtn.disabled = true;
+        });
+    }
+
+    startNewGame();
+})();
+</script>
+</body>
+</html>

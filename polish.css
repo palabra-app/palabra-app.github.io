@@ -1,0 +1,187 @@
+/* LinguaDesk – dopracowanie interfejsu (polish.css)
+   Ładuj PO style.css. Mniej koloru akcentu, wyraźny stan "wybrane", delikatne powiększanie przycisków po najechaniu. */
+
+/* ===== 1. PRZYCISKI: PŁYNNE PRZEJŚCIA I POWIĘKSZENIE PO NAJECHANIU ===== */
+html body button {
+  transition: transform .16s ease, background-color .16s ease, border-color .16s ease, color .16s ease, box-shadow .16s ease, opacity .16s ease !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html body button:not(:disabled):hover:not(#_a):not(#_b) { transform: scale(1.04) !important; }
+  html body button:not(:disabled):active:not(#_a):not(#_b) { transform: scale(.97) !important; }
+  /* duże elementy – mniejsze powiększenie */
+  html body .ld-quiz-answer:not(:disabled):hover:not(#_a):not(#_b):not(#_c),
+  html body .ld-flashcard:hover:not(#_a):not(#_b):not(#_c) { transform: scale(1.015) !important; }
+  html body .ld-wkey:hover:not(#_a):not(#_b):not(#_c) { transform: scale(1.06) !important; }
+}
+
+/* ===== 2. ZESTAWY: NEUTRALNA BAZA (akcent tylko tam, gdzie trzeba) ===== */
+#sets #ld-sets-app button {
+  background: var(--white, #fff) !important;
+  color: var(--text) !important;
+  border: 1px solid rgba(128,128,128,.3) !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,.06) !important;
+  filter: none !important;
+}
+#sets #ld-sets-app button:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent, #7c6cf0) 9%, var(--white, #fff)) !important;
+  border-color: color-mix(in srgb, var(--accent, #7c6cf0) 55%, transparent) !important;
+  filter: none !important;
+}
+#sets #ld-sets-app button:disabled { opacity: .45; }
+
+/* główne akcje: jeden wyraźny przycisk na ekran */
+#sets #ld-sets-app .primary-button,
+#sets #ld-sets-app #ld-quiz-start,
+#sets #ld-sets-app #ld-quiz-check,
+#sets #ld-sets-app #ld-quiz-next,
+#sets #ld-sets-app #ld-card-known,
+#sets #ld-sets-app #ld-complete-repeat,
+#sets #ld-sets-app #ld-quiz-fix-mistakes,
+#sets #ld-sets-app .ld-set-form-footer button[type="submit"] {
+  background: var(--accent, #7c6cf0) !important;
+  color: #fff !important;
+  border-color: var(--accent, #7c6cf0) !important;
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--accent, #7c6cf0) 28%, transparent) !important;
+}
+#sets #ld-sets-app .primary-button:hover:not(:disabled),
+#sets #ld-sets-app #ld-quiz-start:hover,
+#sets #ld-sets-app #ld-quiz-check:hover,
+#sets #ld-sets-app #ld-quiz-next:hover,
+#sets #ld-sets-app #ld-card-known:hover,
+#sets #ld-sets-app #ld-complete-repeat:hover,
+#sets #ld-sets-app #ld-quiz-fix-mistakes:hover,
+#sets #ld-sets-app .ld-set-form-footer button[type="submit"]:hover {
+  background: var(--accent, #7c6cf0) !important;
+  filter: brightness(1.06) !important;
+}
+
+/* ===== 3. ZAKŁADKI TRYBÓW (Fiszki / Quiz / Lista / Pisanie) – WYRAŹNIE WIDAĆ, KTÓRA JEST WYBRANA ===== */
+#sets #ld-sets-app .ld-set-mode-switch {
+  background: var(--white, #fff) !important;
+  border: 1px solid rgba(128,128,128,.22) !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,.05) !important;
+}
+#sets #ld-sets-app .ld-set-mode-switch button {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  color: color-mix(in srgb, var(--text) 78%, transparent) !important;
+  box-shadow: none !important;
+}
+#sets #ld-sets-app .ld-set-mode-switch button:hover:not(.active) {
+  background: color-mix(in srgb, var(--accent, #7c6cf0) 10%, transparent) !important;
+  border-color: transparent !important;
+  color: var(--accent, #7c6cf0) !important;
+}
+#sets #ld-sets-app .ld-set-mode-switch button.active {
+  background: var(--accent, #7c6cf0) !important;
+  border-color: var(--accent, #7c6cf0) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--accent, #7c6cf0) 28%, transparent) !important;
+}
+
+/* ===== 4. PASEK NARZĘDZI (język wymowy itd.) – WYBRANE = LEKKO PODŚWIETLONE ===== */
+#sets #ld-sets-app #ld-st-bar {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 18px !important;
+  padding: 14px 20px !important;
+  justify-content: center;
+  background: var(--white, #fff) !important;
+  border: 1px solid rgba(128,128,128,.22);
+  border-radius: 18px !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,.05);
+}
+#sets #ld-sets-app .ld-st-seg {
+  background: color-mix(in srgb, var(--accent, #7c6cf0) 8%, transparent) !important;
+}
+#sets #ld-sets-app .ld-st-seg button {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  color: var(--text) !important;
+  box-shadow: none !important;
+}
+#sets #ld-sets-app .ld-st-seg button:hover:not(.on) {
+  background: color-mix(in srgb, var(--accent, #7c6cf0) 12%, transparent) !important;
+}
+#sets #ld-sets-app .ld-st-seg button.on {
+  background: var(--white, #fff) !important;
+  border-color: var(--accent, #7c6cf0) !important;
+  color: var(--accent, #7c6cf0) !important;
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent, #7c6cf0) 22%, transparent) !important;
+}
+
+/* ===== 5. FISZKA ===== */
+#sets #ld-sets-app .ld-flashcard {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  border-radius: 18px !important;
+}
+#sets #ld-sets-app .ld-flashcard:hover:not(:disabled) { background: transparent !important; }
+#sets #ld-sets-app .ld-flashcard-face {
+  box-shadow: 0 8px 24px rgba(0,0,0,.08) !important;
+}
+#sets #ld-sets-app .ld-flashcard-face strong { color: var(--text) !important; }
+
+/* ===== 6. QUIZ ===== */
+#sets #ld-sets-app .ld-quiz-answer {
+  background: var(--white, #fff) !important;
+  color: var(--text) !important;
+  border: 1.5px solid rgba(128,128,128,.38) !important;
+}
+#sets #ld-sets-app .ld-quiz-answer span {
+  background: color-mix(in srgb, var(--accent, #7c6cf0) 14%, transparent) !important;
+  color: var(--text) !important;
+}
+#sets #ld-sets-app .ld-quiz-answer:hover:not(:disabled):not(.selected) {
+  background: color-mix(in srgb, var(--accent, #7c6cf0) 7%, var(--white, #fff)) !important;
+  border-color: color-mix(in srgb, var(--accent, #7c6cf0) 55%, transparent) !important;
+}
+#sets #ld-sets-app button.ld-quiz-answer.selected {
+  background: color-mix(in srgb, var(--accent, #7c6cf0) 14%, transparent) !important;
+  border-color: var(--accent, #7c6cf0) !important;
+}
+#sets #ld-sets-app button.ld-quiz-answer.selected span {
+  background: var(--accent, #7c6cf0) !important;
+  color: #fff !important;
+}
+#sets #ld-sets-app .ld-quiz-answer.correct {
+  background: rgba(34,197,94,.16) !important;
+  border-color: #22c55e !important;
+}
+#sets #ld-sets-app .ld-quiz-answer.incorrect {
+  background: rgba(239,68,68,.14) !important;
+  border-color: #ef4444 !important;
+}
+html[data-cvd="on"] #sets #ld-sets-app .ld-quiz-answer.correct { background: rgba(0,114,178,.16) !important; border-color: #0072B2 !important; }
+html[data-cvd="on"] #sets #ld-sets-app .ld-quiz-answer.incorrect { background: rgba(213,94,0,.16) !important; border-color: #D55E00 !important; }
+
+/* ===== 7. PRZYCISKI WYMOWY ===== */
+#sets #ld-sets-app .ld-speak-btn,
+#daily-word .ld-speak-btn,
+#ld-review-overlay .ld-speak-btn,
+.ld-ty-prompt .ld-speak-btn {
+  background: transparent !important;
+  color: var(--accent, #7c6cf0) !important;
+  border: 1px solid rgba(128,128,128,.38) !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+}
+#sets #ld-sets-app .ld-speak-btn:hover:not(:disabled) { background: color-mix(in srgb, var(--accent, #7c6cf0) 12%, transparent) !important; }
+
+/* ===== 8. KARTY ZESTAWÓW ===== */
+#sets #ld-sets-app .ld-set-open {
+  background: var(--white, #fff) !important;
+  color: var(--text) !important;
+}
+#sets #ld-sets-app .ld-set-delete {
+  background: transparent !important;
+  color: var(--muted, #8b93a1) !important;
+  border-color: transparent !important;
+}
+#sets #ld-sets-app .ld-set-delete:hover { color: #ef4444 !important; background: rgba(239,68,68,.12) !important; }
+
+/* ===== 9. TRYB PISANIA I KLAWISZE ZNAKÓW ===== */
+#sets #ld-sets-app .ld-ty-keys button { background: var(--white, #fff) !important; }
+
+
