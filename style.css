@@ -13202,3 +13202,145 @@ html, body { max-width: 100%; overflow-x: hidden; }
 
 /* 3. Bezpieczne marginesy na iPhone'ach z wycięciem */
 body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+
+.sidebar {
+  height: 100dvh !important;
+  overflow-y: auto !important;
+  padding-bottom: 24px !important;
+  box-sizing: border-box !important;
+}
+
+.sidebar .navigation {
+  gap: 2px !important;
+}
+
+.sidebar .nav-link {
+  padding-top: 9px !important;
+  padding-bottom: 9px !important;
+}
+
+.ld-avatar-drawer {
+  display: none !important;
+}
+/* Równe kolumny 50/50 dla „Kontynuuj naukę” i „Najbliższe wydarzenia” */
+@media (min-width: 901px) {
+  #dashboard .dashboard-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+/* Ukrycie zielonego napisu „Gotowy na pierwszą rundę?” w karcie WordRush */
+.ld-dash-pill {
+  display: none !important;
+}
+
+/* === POPRAWKA CZYTELNOŚCI NA CIEMNYM MOTYWIE === */
+[data-theme="dark"],
+body.dark-theme {
+  color: #f5f5f7;
+}
+
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] strong,
+[data-theme="dark"] label,
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme h4,
+body.dark-theme strong,
+body.dark-theme label {
+  color: #f5f5f7 !important;
+}
+
+[data-theme="dark"] p,
+[data-theme="dark"] .small-label,
+[data-theme="dark"] .ld-set-help,
+[data-theme="dark"] .ld-summary-message,
+body.dark-theme p,
+body.dark-theme .small-label,
+body.dark-theme .ld-set-help,
+body.dark-theme .ld-summary-message {
+  color: #b4b4bc !important;
+}
+
+/* Karty, formularze i menu rozwijane */
+[data-theme="dark"] .surface-card,
+[data-theme="dark"] .ld-set-create-form,
+[data-theme="dark"] .ld-avatar-menu,
+[data-theme="dark"] .ld-year-popover,
+[data-theme="dark"] .ld-sets-summary,
+body.dark-theme .surface-card,
+body.dark-theme .ld-set-create-form,
+body.dark-theme .ld-avatar-menu,
+body.dark-theme .ld-year-popover,
+body.dark-theme .ld-sets-summary {
+  background: #1c1c1e !important;
+  color: #f5f5f7 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+[data-theme="dark"] .ld-avatar-menu-item,
+body.dark-theme .ld-avatar-menu-item {
+  color: #f5f5f7 !important;
+}
+
+/* Pola tekstowe, selecty i placeholdery */
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select,
+body.dark-theme input,
+body.dark-theme textarea,
+body.dark-theme select {
+  background: #2c2c2e !important;
+  color: #f5f5f7 !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+[data-theme="dark"] input::placeholder,
+[data-theme="dark"] textarea::placeholder,
+body.dark-theme input::placeholder,
+body.dark-theme textarea::placeholder {
+  color: #8e8e93 !important;
+}
+
+/* Kolory trafień WordRush na ciemnym motywie (bez psucia trybu dla daltonistów) */
+html[data-theme="dark"]:not([data-cvd="on"]) .ld-wtile.correct,
+html[data-theme="dark"]:not([data-cvd="on"]) .ld-wkey.correct,
+html:not([data-cvd="on"]) body.dark-theme .ld-wtile.correct,
+html:not([data-cvd="on"]) body.dark-theme .ld-wkey.correct {
+  background: linear-gradient(135deg, #22c55e, #16a34a) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"]:not([data-cvd="on"]) .ld-wtile.present,
+html[data-theme="dark"]:not([data-cvd="on"]) .ld-wkey.present,
+html:not([data-cvd="on"]) body.dark-theme .ld-wtile.present,
+html:not([data-cvd="on"]) body.dark-theme .ld-wkey.present {
+  background: linear-gradient(135deg, #f59e0b, #d97706) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"]:not([data-cvd="on"]) .ld-wtile.absent,
+html[data-theme="dark"]:not([data-cvd="on"]) .ld-wkey.absent,
+html:not([data-cvd="on"]) body.dark-theme .ld-wtile.absent,
+html:not([data-cvd="on"]) body.dark-theme .ld-wkey.absent {
+  background: #3f4756 !important;
+  border-color: transparent !important;
+  color: #cbd5e1 !important;
+}
+
+.sidebar .logo {
+  margin-bottom: 12px !important;
+}
+
+.sidebar .menu-title {
+  margin-top: 8px !important;
+  margin-bottom: 8px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
