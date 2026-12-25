@@ -1,11 +1,11 @@
-/* profile-avatar.js — Zmiana zdjęcia profilowego w Ustawieniach (po zalogowaniu) */
+/* profile-avatar.js — Zmiana zdjęcia profilowego w Ustawieniach (zintegrowane z account.js) */
 (function () {
   const STORAGE_KEY = 'ld_user_avatar';
   const AVATAR_SIZE = 256;
 
   function isLoggedIn() {
     try {
-      if (window.ldAccount && window.ldAccount.user) return true;
+      if (window.LDAccount && window.LDAccount.user) return true;
       for (let i = 0; i < localStorage.length; i++) {
         const k = localStorage.key(i);
         if (k && k.startsWith('sb-') && k.endsWith('-auth-token')) {
@@ -13,8 +13,6 @@
           if (val && val.includes('access_token')) return true;
         }
       }
-      const badge = document.querySelector('#ld-account-status, .ld-account-email');
-      if (badge && badge.textContent && badge.textContent.includes('@')) return true;
     } catch (e) {}
     return false;
   }
@@ -44,23 +42,27 @@
   }
 
   function applyAvatarEverywhere() {
-    const dataUrl = localStorage.getItem(STORAGE_KEY);
+    const dataUrl = isLoggedIn() ? localStorage.getItem(STORAGE_KEY) : null;
     const targets = document.querySelectorAll(
-      '.ld-avatar-btn, #ld-account-avatar, .ld-profile-avatar-preview'
+      '.avatar, .topbar-avatar, .user-avatar, .ld-acc-av, .ld-profile-avatar-preview'
     );
     targets.forEach((el) => {
       if (dataUrl) {
-        el.dataset.ldOrigText = el.dataset.ldOrigText || el.textContent.trim();
+        if (!el.dataset.ldOrigHtml && el.innerHTML.trim()) {
+          el.dataset.ldOrigHtml = el.innerHTML;
+        }
         el.style.backgroundImage = `url("${dataUrl}")`;
         el.style.backgroundSize = 'cover';
         el.style.backgroundPosition = 'center';
         el.style.color = 'transparent';
-        el.textContent = '';
+        if (el.innerHTML !== '') el.innerHTML = '';
       } else {
-        el.style.backgroundImage = '';
-        el.style.color = '';
-        if (el.dataset.ldOrigText) {
-          el.textContent = el.dataset.ldOrigText;
+        if (el.style.backgroundImage) {
+          el.style.backgroundImage = '';
+          el.style.color = '';
+          if (el.dataset.ldOrigHtml) {
+            el.innerHTML = el.dataset.ldOrigHtml;
+          }
         }
       }
     });
@@ -75,6 +77,7 @@
 
     if (!loggedIn) {
       if (card) card.style.display = 'none';
+      applyAvatarEverywhere();
       return;
     }
 
@@ -87,16 +90,16 @@
       card.innerHTML = `
         <h3 style="margin:0 0 6px 0;">Zdjęcie profilowe</h3>
         <p class="small-label" style="margin:0 0 14px 0;">
-          Widoczne w lewym dolnym rogu i w menu profilu. Zdjęcie jest automatycznie przycinane do kwadratu.
+          Zastępuje kółko profilu (globus / inicjał) w pasku bocznym, górnym i oknie konta.
         </p>
         <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
           <div class="ld-profile-avatar-preview" style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#6366f1,#8b5cf6);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:22px;flex-shrink:0;">U</div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <label class="primary-btn" style="cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;">
+            <label class="primary-button" style="cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;">
               Wybierz zdjęcie
               <input id="ld-avatar-file-input" type="file" accept="image/*" style="display:none;">
             </label>
-            <button id="ld-avatar-remove-btn" type="button" class="secondary-btn" style="padding:10px 16px;border-radius:10px;cursor:pointer;">
+            <button id="ld-avatar-remove-btn" type="button" class="secondary-button" style="padding:10px 16px;border-radius:10px;cursor:pointer;">
               Usuń zdjęcie
             </button>
           </div>
@@ -104,8 +107,12 @@
         <div id="ld-avatar-msg" class="small-label" style="margin-top:10px;"></div>
       `;
 
-      const container = settingsSection.querySelector('.settings-grid, .settings-container') || settingsSection;
-      container.prepend(card);
+      const accCard = document.getElementById('ld-acc-settings-card');
+      if (accCard) {
+        accCard.insertAdjacentElement('afterend', card);
+      } else {
+        settingsSection.prepend(card);
+      }
 
       const input = card.querySelector('#ld-avatar-file-input');
       const removeBtn = card.querySelector('#ld-avatar-remove-btn');
@@ -120,8 +127,8 @@
           localStorage.setItem(STORAGE_KEY, dataUrl);
           applyAvatarEverywhere();
           msg.textContent = 'Zapisano nowe zdjęcie profilowe.';
-          if (window.ldAccount && typeof window.ldAccount.push === 'function') {
-            window.ldAccount.push();
+          if (window.LDAccount && typeof window.LDAccount.syncNow === 'function') {
+            window.LDAccount.syncNow();
           }
         } catch (err) {
           msg.textContent = err.message || 'Nie udało się zapisać zdjęcia.';
@@ -133,8 +140,8 @@
         localStorage.removeItem(STORAGE_KEY);
         applyAvatarEverywhere();
         msg.textContent = 'Usunięto zdjęcie profilowe.';
-        if (window.ldAccount && typeof window.ldAccount.push === 'function') {
-          window.ldAccount.push();
+        if (window.LDAccount && typeof window.LDAccount.syncNow === 'function') {
+          window.LDAccount.syncNow();
         }
       });
     }
@@ -146,14 +153,24 @@
   function init() {
     renderSettingsCard();
     applyAvatarEverywhere();
-    // Odśwież po zmianie zakładki lub po załadowaniu sesji Supabase
-    window.addEventListener('storage', renderSettingsCard);
+
+    window.addEventListener('storage', () => {
+      renderSettingsCard();
+      applyAvatarEverywhere();
+    });
+
     document.addEventListener('click', (e) => {
-      if (e.target && e.target.closest && e.target.closest('[data-section="settings"]')) {
-        setTimeout(renderSettingsCard, 50);
+      if (e.target && e.target.closest && e.target.closest('[data-page="settings"], [data-action="account"]')) {
+        setTimeout(() => {
+          renderSettingsCard();
+          applyAvatarEverywhere();
+        }, 80);
       }
     });
-    setTimeout(renderSettingsCard, 1200);
+
+    // Odświeżaj po załadowaniu sesji z account.js (Supabase)
+    setTimeout(renderSettingsCard, 600);
+    setTimeout(renderSettingsCard, 1800);
   }
 
   if (document.readyState === 'loading') {
