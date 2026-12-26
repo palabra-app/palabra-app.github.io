@@ -1,4 +1,4 @@
-/* LinguaDesk – żywy panel główny (dashboard-live.js)
+/* Palabra – żywy panel główny (dashboard-live.js)
    Podmienia liczby i karty "na sztywno" na prawdziwe dane z Twojej aplikacji.
    Ładuj PO script.js (i po study-tools.js, srs-review.js, jeśli ich używasz). */
 (() => {

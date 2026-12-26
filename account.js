@@ -1,4 +1,4 @@
-/* LinguaDesk – konto, logowanie i synchronizacja (account.js) – Supabase
+/* Palabra – konto, logowanie i synchronizacja (account.js) – Supabase
    Wymaga pliku supabase-config.js (adres projektu + klucz "anon/publishable").
    Ładuj PO script.js:  <script src="supabase-config.js"></script>  <script src="account.js"></script> */
 (() => {

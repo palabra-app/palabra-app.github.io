@@ -1,4 +1,4 @@
-/* LinguaDesk – prawdziwe statystyki (stats-page.js) */
+/* Palabra – prawdziwe statystyki (stats-page.js) */
 (() => {
   const sec = document.getElementById("statistics");
   if (!sec) return;

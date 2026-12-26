@@ -1,4 +1,4 @@
-/* LINGUADESK – MOTYW AUTO + DOSTĘPNOŚĆ (a11y-theme.js) */
+/* PALABRA – MOTYW AUTO + DOSTĘPNOŚĆ (a11y-theme.js) */
 (() => {
   const K_AUTO = "ld_theme_auto";
   const K_CVD = "ld_cvd";

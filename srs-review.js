@@ -1,4 +1,4 @@
-/* LINGUADESK – POWTÓRKA NA DZIŚ (srs-review.js) */
+/* PALABRA – POWTÓRKA NA DZIŚ (srs-review.js) */
 (() => {
   const MAX_SESSION = 30;
   const LOG_KEY = "linguadesk-review-log";

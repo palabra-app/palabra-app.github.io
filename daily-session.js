@@ -1,4 +1,4 @@
-/* LinguaDesk – Dzisiejsza sesja (daily-session.js)
+/* Palabra – Dzisiejsza sesja (daily-session.js)
    Jedno kliknięcie = krótka sesja: powtórka fiszek (SRS) → mini-test ABCD → słówko dnia.
    Ładuj PO script.js (i po dashboard-live.js). */
 (() => {

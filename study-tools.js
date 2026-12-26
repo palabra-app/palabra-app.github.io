@@ -1,4 +1,4 @@
-/* LinguaDesk – narzędzia nauki (study-tools.js)
+/* Palabra – narzędzia nauki (study-tools.js)
    Wymowa (czytanie na głos), tryb pisania odpowiedzi, import i eksport fiszek (CSV/TSV). */
 (() => {
   const sec = document.getElementById("sets");

@@ -1,4 +1,4 @@
-/* LinguaDesk – ćwiczenia: Testy ABCD i Tłumaczenia (exercises-extra.js)
+/* Palabra – ćwiczenia: Testy ABCD i Tłumaczenia (exercises-extra.js)
    Ładuj PO script.js. Działa na kartach [data-exercise="quiz"] i [data-exercise="translation"]. */
 (() => {
   const page = document.getElementById("exercises");

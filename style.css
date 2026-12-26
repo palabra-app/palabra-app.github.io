@@ -1051,7 +1051,7 @@ footer span {
 }
 
 
-/* ===== LINGUADESK – APPLE INSPIRED UI ===== */
+/* ===== PALABRA – APPLE INSPIRED UI ===== */
 
 /* Logo */
 .logo {
@@ -1248,7 +1248,7 @@ input, select {
 }
 
 /* ==================================
-   LINGUADESK – KALENDARZ TYGODNIOWY
+   PALABRA – KALENDARZ TYGODNIOWY
 ================================== */
 
 .calendar-container {
@@ -1639,7 +1639,7 @@ input, select {
 }
 
 /* ==================================
-   LINGUADESK – CZYTELNOŚĆ I TYPOGRAFIA
+   PALABRA – CZYTELNOŚĆ I TYPOGRAFIA
 ================================== */
 
 /* Główna czcionka aplikacji */
@@ -2523,7 +2523,7 @@ p, label, button, input, select, textarea {
 
 
 /* ==========================================
-   LINGUADESK – MOJE ZESTAWY
+   PALABRA – MOJE ZESTAWY
 ========================================== */
 
 #ld-sets-app {
@@ -3512,7 +3512,7 @@ p, label, button, input, select, textarea {
 
 
 /* ==========================================
-   LINGUADESK – USTAWIENIA
+   PALABRA – USTAWIENIA
 ========================================== */
 
 .settings-layout {
@@ -3632,7 +3632,7 @@ p, label, button, input, select, textarea {
 
 
 /* ==========================================
-   LINGUADESK – SPÓJNY MOTYW CIEMNY
+   PALABRA – SPÓJNY MOTYW CIEMNY
 ========================================== */
 
 html[data-theme="dark"] {
@@ -3984,7 +3984,7 @@ html[data-theme="dark"] .settings-footer {
 
 
 /* ==========================================
-   LINGUADESK – ROZSZERZONY KOLOR AKCENTU
+   PALABRA – ROZSZERZONY KOLOR AKCENTU
 ========================================== */
 
 /* GŁÓWNE ELEMENTY AKCENTOWE */
@@ -4286,7 +4286,7 @@ html[data-theme="dark"] .settings-footer {
     }
 }
 
-/* LINGUADESK – MIKROANIMACJE */
+/* PALABRA – MIKROANIMACJE */
 
 @keyframes ldFadeUp {
     from {
@@ -5173,7 +5173,7 @@ width: 100%;
 
 
 /* =====================================
-   LINGUADESK – INTERFEJS ĆWICZEŃ
+   PALABRA – INTERFEJS ĆWICZEŃ
 ===================================== */
 
 .ld-exercise-container {
@@ -6016,7 +6016,7 @@ width: 100%;
 }
 
 
-/* LINGUADESK – FISZKI */
+/* PALABRA – FISZKI */
 
 .ld-flashcards {
     max-width: 760px;
@@ -6573,7 +6573,7 @@ width: 100%;
 }
 
 /* ==========================================
-   PRZYJEMNE MIKRO-ANIMACJE LINGUADESK
+   PRZYJEMNE MIKRO-ANIMACJE PALABRA
 ========================================== */
 
 /* Definicje animacji */
@@ -6842,7 +6842,7 @@ textarea {
     animation: ldFadeSlideUp 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-/* 2. Baner powitalny "WITAJ W LINGUADESK" */
+/* 2. Baner powitalny "WITAJ W PALABRA" */
 .page.active .welcome {
     animation: ldFadeSlideUp 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
@@ -9653,7 +9653,7 @@ body.dark-theme .topbar-date,
     border: 1px solid rgba(255, 255, 255, 0.1) !important;
 }
 
-/* 2. Baner powitalny (WITAJ W LINGUADESK / ¡Hola!) */
+/* 2. Baner powitalny (WITAJ W PALABRA / ¡Hola!) */
 body.dark-theme .welcome-banner,
 [data-theme="dark"] .welcome-banner,
 body.dark-theme .hero-card,
@@ -9882,7 +9882,7 @@ body.dark-theme .continue-btn:hover,
 /*
 
 /* =========================================================
-   DOPRACOWANY TRYB CIEMNY – POD DOKŁADNE KLASY LINGUADESK
+   DOPRACOWANY TRYB CIEMNY – POD DOKŁADNE KLASY PALABRA
    ========================================================= */
 
 /* 1. Główne tło i typografia */
@@ -10795,7 +10795,7 @@ body.dark-theme .ld-fcol span,
     display: inline-block !important;
 }
 
-/* Dolny pasek – wyśrodkowany napis LinguaDesk */
+/* Dolny pasek – wyśrodkowany napis Palabra */
 .ld-footer-bottom {
     display: flex !important;
     align-items: center !important;
@@ -13176,7 +13176,7 @@ body.dark-theme .ld-attach-item,
     box-shadow: 0 0 12px color-mix(in srgb, var(--accent, #7c6cf0) 55%, transparent);
 }
 
-/* LinguaDesk – poprawki mobilne (mobile-fix.css). Załaduj PO style.css i polish.css. */
+/* Palabra – poprawki mobilne (mobile-fix.css). Załaduj PO style.css i polish.css. */
 
 /* 1. Brak poziomego przewijania strony (np. od ukrytego menu awatara) */
 html, body { max-width: 100%; overflow-x: hidden; }
@@ -13343,4 +13343,35 @@ html:not([data-cvd="on"]) body.dark-theme .ld-wkey.absent {
   margin-bottom: 8px !important;
   padding-top: 0 !important;
   padding-bottom: 0 !important;
+}
+
+/* Skrót z "..." w lewym dolnym rogu; całość widać po kliknięciu w Moje konto */
+.sidebar .sidebar-footer > div,
+.sidebar .profile > div,
+aside .profile > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.sidebar .sidebar-footer strong,
+.sidebar .sidebar-footer span,
+.sidebar .profile strong,
+.sidebar .profile span,
+aside .profile strong,
+aside .profile span {
+  display: block;
+  max-width: 150px;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* Wyśrodkowana, większa i wyraźniejsza nazwa Palabra */
+.sidebar:hover .logo-name {
+  flex: 1;
+  text-align: center;
+  padding-right: 12px;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
 }

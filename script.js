@@ -28,7 +28,7 @@ function showPage(pageId) {
     });
 
     selectedPage.classList.add("active");
-    pageTitle.textContent = titles[pageId] || "LinguaDesk";
+    pageTitle.textContent = titles[pageId] || "Palabra";
 
     history.replaceState(null, "", "#" + pageId);
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -187,7 +187,7 @@ newSetForm.addEventListener("submit", event => {
 loadSavedSets();
 
 
-// Kliknięcie logo LinguaDesk – powrót do panelu głównego
+// Kliknięcie logo Palabra – powrót do panelu głównego
 const homeLogo = document.getElementById("home-logo");
 
 homeLogo.addEventListener("click", event => {
@@ -196,7 +196,7 @@ homeLogo.addEventListener("click", event => {
 });
 
 // ==================================
-// LINGUADESK – KALENDARZ TYGODNIOWY
+// PALABRA – KALENDARZ TYGODNIOWY
 // ==================================
 
 const ldCalStartHour = 6;
@@ -1347,7 +1347,7 @@ document.addEventListener("change", event => {
 ldLearnRenderDashboard();
 
 // ==========================================
-// LINGUADESK – DZIENNA AKTYWNOŚĆ I SERIA NAUKI
+// PALABRA – DZIENNA AKTYWNOŚĆ I SERIA NAUKI
 // ==========================================
 
 const ldActivityStorageKey = "linguadesk-learning-activity";
@@ -1694,7 +1694,7 @@ ldActivityRender();
 
 
 // ==========================================
-// LINGUADESK – MOJE ZESTAWY
+// PALABRA – MOJE ZESTAWY
 // FISZKI + QUIZY + ZAPIS POSTĘPU
 // ==========================================
 
@@ -2686,7 +2686,7 @@ ldSetsPrepare();
 
 
 // ==========================================
-// LINGUADESK – SYSTEM USTAWIEŃ
+// PALABRA – SYSTEM USTAWIEŃ
 // ==========================================
 
 const ldThemeStorageKey = "linguadesk-theme";
@@ -2835,7 +2835,7 @@ if (ldExportButton) {
         }
 
         const backup = {
-            application: "LinguaDesk",
+            application: "Palabra",
             exportDate: new Date().toISOString(),
             data: exportedData
         };
@@ -2884,7 +2884,7 @@ if (ldResetButton) {
 }
 
 // ==========================================
-// LINGUADESK – SYSTEM POWTÓREK SRS
+// PALABRA – SYSTEM POWTÓREK SRS
 // ==========================================
 
 function ldSRSGetDueCards() {

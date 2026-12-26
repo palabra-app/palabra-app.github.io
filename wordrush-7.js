@@ -1,4 +1,4 @@
-/* LinguaDesk – WordRush 2.0 (wordrush.js)
+/* Palabra – WordRush 2.0 (wordrush.js)
    Wybór języka, długości słowa (4-7), liczby prób, słowo dnia, statystyki. */
 (() => {
   const WORDS = window.LD_WR_WORDS;
@@ -418,7 +418,7 @@
     const cvd = document.documentElement.getAttribute("data-cvd") === "on";
     const map = { correct: cvd ? "🟦" : "🟩", present: cvd ? "🟧" : "🟨", absent: "⬛" };
     const grid = results.map((r) => r.map((x) => map[x]).join("")).join("\n");
-    return `LinguaDesk WordRush ${LANGS[cfg.lang].flag} ${cfg.len} ${lit(cfg.len)}${cfg.mode === "daily" ? " · słowo dnia " + todayKey() : ""}\n${won ? finalTries : "X"}/${cfg.tries}\n${grid}`;
+    return `Palabra WordRush ${LANGS[cfg.lang].flag} ${cfg.len} ${lit(cfg.len)}${cfg.mode === "daily" ? " · słowo dnia " + todayKey() : ""}\n${won ? finalTries : "X"}/${cfg.tries}\n${grid}`;
   }
 
   async function copyText(text) {
