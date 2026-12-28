@@ -13375,3 +13375,46 @@ aside .profile span {
   font-weight: 800;
   letter-spacing: -0.02em;
 }
+
+/* Przycinanie długiego imienia i bio w lewym dolnym profilu */
+.user-mini {
+  min-width: 0;
+  overflow: hidden;
+}
+.user-info {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+}
+.user-info strong,
+.user-info span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Brak skakania awatara w prawym górnym rogu */
+.topbar .avatar:hover,
+.topbar .user-avatar:hover {
+  transform: none !important;
+}
+
+/* Szlif na telefony */
+@media (max-width: 720px) {
+  .topbar {
+    padding: 10px 14px !important;
+    gap: 10px;
+  }
+  .topbar h1 {
+    font-size: 1.1rem !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .primary-button,
+  .secondary-button,
+  .quick-action {
+    min-height: 44px;
+  }
+}
