@@ -507,8 +507,10 @@
     const target = sets.find(s => String(s.id) === String(setId));
     if (!target) return false;
     target.cards = target.cards || target.terms || [];
-    target.cards.push({ id: Date.now(), term: word, definition: translation || word, mastered: false });
+    target.cards.forEach(c => { if (!c.front && c.term) { c.front = c.term; c.back = c.definition || c.term; c.known = !!c.known; } });
+    target.cards.push({ id: Date.now(), front: word, back: translation || word, known: false });
     localStorage.setItem(STORAGE_KEY, JSON.stringify(sets));
+    if (typeof window.ldReloadStudySets === 'function') window.ldReloadStudySets();
     return true;
   }
 

@@ -2683,6 +2683,7 @@ function ldSetsFinishQuiz(set) {
 
 ldSetMode = "cards";
 ldSetsPrepare();
+window.ldReloadStudySets = function(){ try{ const f=JSON.parse(localStorage.getItem(ldSetsStorageKey)); if(Array.isArray(f)){ ldStudySets=f; if(typeof ldSetsRender==='function') ldSetsRender(); } }catch(e){} };
 
 
 // ==========================================

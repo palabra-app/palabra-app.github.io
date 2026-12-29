@@ -294,6 +294,7 @@
         <label for="ld-acc-pass">Hasło</label>
         <input id="ld-acc-pass" type="password" autocomplete="${reg ? "new-password" : "current-password"}" required>
         ${reg ? '<label for="ld-acc-pass2">Powtórz hasło</label><input id="ld-acc-pass2" type="password" autocomplete="new-password" required>' : ""}
+        ${reg ? '<div class="ld-acc-roles-title">Jestem</div><div class="ld-acc-roles"><label class="ld-acc-role"><input type="radio" name="ld-acc-role" value="student" checked><span>Uczeń</span></label><label class="ld-acc-role"><input type="radio" name="ld-acc-role" value="teacher"><span>Nauczyciel</span></label></div>' : ""}
         <button class="primary-button ld-acc-btn" type="submit">${reg ? "Utwórz konto" : "Zaloguj się"}</button>
       </form>
       ${CFG.google ? '<button type="button" class="ld-acc-alt" id="ld-acc-google">Kontynuuj przez Google</button>' : ""}
@@ -309,7 +310,7 @@
         if (reg) {
           if (pass.length < 8) throw new Error("Hasło powinno mieć co najmniej 8 znaków.");
           if (pass !== box.querySelector("#ld-acc-pass2").value) throw new Error("Hasła nie są takie same.");
-          const { data, error } = await sb.auth.signUp({ email, password: pass, options: { emailRedirectTo: siteUrl() } });
+          const { data, error } = await sb.auth.signUp({ email, password: pass, options: { emailRedirectTo: siteUrl(), data: { role: ((box.querySelector('input[name="ld-acc-role"]:checked') || {}).value === "teacher") ? "teacher" : "student" } } });
           if (error) throw error;
           if (!data.session) showMsg("ok", "Konto utworzone. Kliknij link potwierdzający w wiadomości e-mail, a potem zaloguj się.");
           else closeOverlay();
