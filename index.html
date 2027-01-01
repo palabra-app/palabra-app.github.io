@@ -202,7 +202,20 @@
                     <span class="stat-caption">Regularność ma znaczenie</span>
                 </div>
             </div>
-
+<section class="ld-dash-classes" id="ldDashClasses" hidden>
+                <div class="ld-dash-classes-head">
+                    <h3>Moje klasy</h3>
+                    <button type="button" class="text-button" data-go="classes">Zobacz wszystkie →</button>
+                </div>
+                <div class="ld-dash-classes-grid" id="ldDashClassesGrid"></div>
+            </section>
+            <section class="ld-dash-classes" id="ldDashClasses" hidden>
+    <div class="ld-dash-classes-head">
+        <h3>Moje klasy</h3>
+        <button type="button" class="text-button" data-go="classes">Zobacz wszystkie →</button>
+    </div>
+    <div class="ld-dash-classes-grid" id="ldDashClassesGrid"></div>
+</section>
             <div class="dashboard-grid">
                 <div class="surface-card">
                     <div class="card-heading">
@@ -1645,7 +1658,7 @@ document.querySelectorAll(".ld-copy-email").forEach((btn) => {
         const cacheKey = `${lang}:${guess}`;
         if (validWordCache.has(cacheKey)) return validWordCache.get(cacheKey);
 
-        // Szybki filtr oczywistych śmieci (zawsze działa, także offline)
+        // Szybki filtr oczywistych śmieci
         const hasVowel = /[AEIOUYĄĘÓÄÖÜ]/.test(guess);
         const tripleSame = /(.)\1\1/.test(guess);
         const uniqueLetters = new Set(guess).size;
@@ -1654,24 +1667,34 @@ document.querySelectorAll(".ld-copy-email").forEach((btn) => {
             return false;
         }
 
-        // Dla angielskiego: weryfikacja w darmowym słowniku (odrzuca FSDIJ, RAKSF itp.)
+        // Angielski: dictionaryapi.dev
         if (lang === "en") {
             try {
-                const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${guess.toLowerCase()}`);
+                const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(guess.toLowerCase())}`);
                 const exists = res.ok;
                 validWordCache.set(cacheKey, exists);
                 return exists;
             } catch {
-                // Brak internetu – wracamy do podstawowego filtra
-                return true;
+                return false;
             }
         }
 
-        // Dla PL / ES / DE: odrzucamy zbitki 4+ spółgłosek pod rząd (np. FSDIJ ma 3, RAKSF ma 3)
-        const tooManyConsonants = /[^AEIOUYĄĘÓÄÖÜ]{4,}/.test(guess);
-        const result = !tooManyConsonants;
-        validWordCache.set(cacheKey, result);
-        return result;
+        // PL / ES / DE: darmowe API Wiktionary (sprawdza, czy hasło realnie istnieje)
+        try {
+            const wordLower = guess.toLowerCase();
+            const res = await fetch(
+                `https://${lang}.wiktionary.org/w/api.php?action=query&titles=${encodeURIComponent(wordLower)}&format=json&origin=*`
+            );
+            if (!res.ok) return false;
+            const data = await res.json();
+            const pages = data && data.query && data.query.pages ? data.query.pages : {};
+            const exists = !Object.prototype.hasOwnProperty.call(pages, "-1");
+            validWordCache.set(cacheKey, exists);
+            return exists;
+        } catch {
+            // Jeśli brak internetu – wpuszczamy tylko słowa z wbudowanej listy
+            return false;
+        }
     }
 
     function setStatus(msg, isError = false, autoReset = false) {

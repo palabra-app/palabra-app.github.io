@@ -1906,7 +1906,7 @@ function ldSetsRenderLibrary() {
                             return `
                                 <article class="ld-set-card">
                                     <div class="ld-set-card-top">
-                                        <span class="ld-set-card-icon">📖</span>
+                                        <span class="ld-set-card-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5A2.5 2.5 0 0 1 6.5 19H20"/><path d="M9 8h6"/></svg></span>
                                         <button
                                             type="button"
                                             class="ld-set-delete"
@@ -1915,7 +1915,10 @@ function ldSetsRenderLibrary() {
                                         >×</button>
                                     </div>
 
-                                    <h3>${ldSetsEscape(set.name)}</h3>
+                                   <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px">
+                                        <h3 style="margin:0">${ldSetsEscape(set.name)}</h3>
+                                        ${set.fromTeacher ? `<span class="ld-teacher-badge">Od nauczyciela</span>` : ""}
+                                    </div>
                                     <p>${ldSetsEscape(set.description || "Własny zestaw do nauki")}</p>
 
                                     <div class="ld-set-card-meta">
